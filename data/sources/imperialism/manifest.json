@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-02T11:49:51.290736+00:00",
+  "as_of": "2026-12-03T15:53:48.014639+00:00",
   "sources": [
     {
       "season": 2016,
@@ -75,1519 +75,1539 @@
       "season": 2026,
       "url": "https://raw.githubusercontent.com/sportsdataverse/cfbfastR-cfb-data/main/cfb/cfb_schedules/parquet/cfb_schedules_2026.parquet",
       "file": "data/sources/imperialism/schedules_2026.parquet",
-      "sha256": "1981ad4bdf06609f3734877b4a936386cba3c611589395cc8433696f7d43fcb4",
-      "retrieved_at": "2026-12-02T11:49:51.290736+00:00",
+      "sha256": "20d933a8bfba82e2837421aa782d8f1a46e63abcffbaef3990c3ffae0397b76e",
+      "retrieved_at": "2026-12-03T15:53:48.014639+00:00",
       "format": "merged_parquet",
       "base": {
         "url": "https://raw.githubusercontent.com/sportsdataverse/cfbfastR-cfb-data/main/cfb/cfb_schedules/parquet/cfb_schedules_2026.parquet",
-        "sha256": "52ba28da52f7c7196d5a93e77c61e10765c095cb73c3080c933c66196878e76a",
-        "retrieved_at": "2026-12-01T03:54:04.515601+00:00",
-        "file": "data/sources/imperialism/updates/20261202T114951Z/base.parquet"
+        "sha256": "1981ad4bdf06609f3734877b4a936386cba3c611589395cc8433696f7d43fcb4",
+        "retrieved_at": "2026-12-02T11:49:51.290736+00:00",
+        "file": "data/sources/imperialism/updates/20261203T155348Z/base.parquet"
       },
       "updates": [
         {
           "url": "https://raw.githubusercontent.com/sportsdataverse/cfbfastR-cfb-data/main/cfb/cfb_schedules/parquet/cfb_schedules_2026.parquet",
-          "file": "data/sources/imperialism/updates/20261202T114951Z/upstream.parquet",
-          "sha256": "96ceed31ab9469542a9bbc7bbd5b15fbf077939b09eabab7fe823cef1ef8e14c"
+          "file": "data/sources/imperialism/updates/20261203T155348Z/upstream.parquet",
+          "sha256": "9737959eadced7f3bcf75943dc368e3d2a2ed2e76e112f9c38976235c1a96e59"
         },
         {
           "url": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/teams/2/schedule?season=2026&seasontype=2",
-          "file": "data/sources/imperialism/updates/20261202T114951Z/team-2-2.json.gz",
-          "sha256": "52bcfb7a6403c0be5da779653afed6bdab3fc041ff9a101bea8346bbcd50c27b"
+          "file": "data/sources/imperialism/updates/20261203T155348Z/team-2-2.json.gz",
+          "sha256": "7e7af1c3ff04a5a5a20f4835efb2840acd69911d2f9afd84b6b917a24d582c4d"
         },
         {
           "url": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/teams/2/schedule?season=2026&seasontype=3",
-          "file": "data/sources/imperialism/updates/20261202T114951Z/team-2-3.json.gz",
-          "sha256": "ef391b1777228126c5548319216ffc7510f3efed5dfdf06a7041ab538ec609ab"
+          "file": "data/sources/imperialism/updates/20261203T155348Z/team-2-3.json.gz",
+          "sha256": "df83b9dc8881503f9c1929394f5957fa320fabc6100adb36151f0deb40e1cc54"
         },
         {
           "url": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/teams/5/schedule?season=2026&seasontype=2",
-          "file": "data/sources/imperialism/updates/20261202T114951Z/team-5-2.json.gz",
-          "sha256": "4ddd13f043c8c42b83e6307e36b4865b4e50288bddbe70ad4c16c4a4d93556e4"
+          "file": "data/sources/imperialism/updates/20261203T155348Z/team-5-2.json.gz",
+          "sha256": "151505edfa3bea9556518fbd5a17d24a29e5a13bafb4130e8975d22c0e47acc5"
         },
         {
           "url": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/teams/5/schedule?season=2026&seasontype=3",
-          "file": "data/sources/imperialism/updates/20261202T114951Z/team-5-3.json.gz",
-          "sha256": "22c0da844c56b74c20ba4c66be655cbbc38dd4bcc589067ea3dee7787aa08623"
+          "file": "data/sources/imperialism/updates/20261203T155348Z/team-5-3.json.gz",
+          "sha256": "497fabc1ae6ae8bfd7a29c970111a62730a0dd2056937b1209b3570f8e011478"
         },
         {
           "url": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/teams/6/schedule?season=2026&seasontype=2",
-          "file": "data/sources/imperialism/updates/20261202T114951Z/team-6-2.json.gz",
-          "sha256": "5e527c5661c3075776f0c2e823fbac3e3fbf0c1fdfeca71cf3421118499efdc9"
+          "file": "data/sources/imperialism/updates/20261203T155348Z/team-6-2.json.gz",
+          "sha256": "1481d9d4276aa2e5ee7f97179b92e6c028f6902e51c5d074726b8f1fcb2cb73b"
         },
         {
           "url": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/teams/6/schedule?season=2026&seasontype=3",
-          "file": "data/sources/imperialism/updates/20261202T114951Z/team-6-3.json.gz",
-          "sha256": "29774d4bc4546de81b137282c98a64ce8c55d8082d440ca9e87d12824b7e0141"
+          "file": "data/sources/imperialism/updates/20261203T155348Z/team-6-3.json.gz",
+          "sha256": "a37a151478b698e4f7318e8165b98fdeaabc03732efa2dd426388ba411d4c1c0"
         },
         {
           "url": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/teams/8/schedule?season=2026&seasontype=2",
-          "file": "data/sources/imperialism/updates/20261202T114951Z/team-8-2.json.gz",
-          "sha256": "c8dccdb1f1ff767184da643a9321843ea90908a67bae875fd881fe9d8175b800"
+          "file": "data/sources/imperialism/updates/20261203T155348Z/team-8-2.json.gz",
+          "sha256": "ff4803ed910bf7ce0520004394c3c1664ae2c37812f206a6b646cbcc2ce1fd12"
         },
         {
           "url": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/teams/8/schedule?season=2026&seasontype=3",
-          "file": "data/sources/imperialism/updates/20261202T114951Z/team-8-3.json.gz",
-          "sha256": "39b71706c28beab36b71056dec993aa41459f63e6f132c4ab8b88cd451171748"
+          "file": "data/sources/imperialism/updates/20261203T155348Z/team-8-3.json.gz",
+          "sha256": "a0072ab89178a28555ab133bdc01f958d88abf1f8b517a5dcf9585306897bbd2"
         },
         {
           "url": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/teams/9/schedule?season=2026&seasontype=2",
-          "file": "data/sources/imperialism/updates/20261202T114951Z/team-9-2.json.gz",
-          "sha256": "dd0b021f26fd55c906096cb398cf387ce21067124345d09faeb8e487edd37ac3"
+          "file": "data/sources/imperialism/updates/20261203T155348Z/team-9-2.json.gz",
+          "sha256": "4b235384a51c5416e25ff3658df9929d6ab1a0d9743cab4d5a0e4cd18079ccb2"
         },
         {
           "url": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/teams/9/schedule?season=2026&seasontype=3",
-          "file": "data/sources/imperialism/updates/20261202T114951Z/team-9-3.json.gz",
-          "sha256": "8507e33b1e76e4bfb23d0951978429852f6ed72fee70deac48a3a7990bbecea6"
+          "file": "data/sources/imperialism/updates/20261203T155348Z/team-9-3.json.gz",
+          "sha256": "35f0ce5b63ebcb495eef8784760fd5d749a4def1fc29ae75a3b1cdcc078bb2ef"
         },
         {
           "url": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/teams/12/schedule?season=2026&seasontype=2",
-          "file": "data/sources/imperialism/updates/20261202T114951Z/team-12-2.json.gz",
-          "sha256": "92b52650336839d460cdaf6a8d49023e9c453193fddb9dda0565bca3cd7c6c09"
+          "file": "data/sources/imperialism/updates/20261203T155348Z/team-12-2.json.gz",
+          "sha256": "da2c7b94db782053cf087e4a9c4195a26a5e0feeb48718a5c611d1ce3117164e"
         },
         {
           "url": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/teams/12/schedule?season=2026&seasontype=3",
-          "file": "data/sources/imperialism/updates/20261202T114951Z/team-12-3.json.gz",
-          "sha256": "0463d609cdc9ca3888f22af7cfd9c7df4f47d35aeb78b9cb3ada9a2f8dc86b9f"
+          "file": "data/sources/imperialism/updates/20261203T155348Z/team-12-3.json.gz",
+          "sha256": "bbec88d9e5e9134c0bb71e7cc6e9541d34ca26024876af6022e54341fa486340"
         },
         {
           "url": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/teams/16/schedule?season=2026&seasontype=2",
-          "file": "data/sources/imperialism/updates/20261202T114951Z/team-16-2.json.gz",
-          "sha256": "656727b99b52f69067b1d42d3dacf1d03a723d8df23a3c9a9ea5191d2a738f05"
+          "file": "data/sources/imperialism/updates/20261203T155348Z/team-16-2.json.gz",
+          "sha256": "9962fbef1057960444d181301666e39416c61d0c23fda3480e953dc367bedaca"
         },
         {
           "url": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/teams/16/schedule?season=2026&seasontype=3",
-          "file": "data/sources/imperialism/updates/20261202T114951Z/team-16-3.json.gz",
-          "sha256": "9abf50e984a53b937650299fd68348b61159754e2555dcb4f0dfbb5c4b9f24e2"
+          "file": "data/sources/imperialism/updates/20261203T155348Z/team-16-3.json.gz",
+          "sha256": "a8e4582aafaebf23bc3b1e5501feb867cf792503ac3a849b41dd1b541358d8c5"
         },
         {
           "url": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/teams/21/schedule?season=2026&seasontype=2",
-          "file": "data/sources/imperialism/updates/20261202T114951Z/team-21-2.json.gz",
-          "sha256": "86d2df8422cfc6ec73bb1873f909685d32efa5de9c0f70fcc89b03efa3ea97bd"
+          "file": "data/sources/imperialism/updates/20261203T155348Z/team-21-2.json.gz",
+          "sha256": "d200273ea7b6f2dd0bdb70387d8bcf049076908d43f72fcd23b9e58e0dc583c1"
         },
         {
           "url": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/teams/21/schedule?season=2026&seasontype=3",
-          "file": "data/sources/imperialism/updates/20261202T114951Z/team-21-3.json.gz",
-          "sha256": "716819e0d7a635faa9fe35af5789c8ccd428ef01a172e7fd23c5131f690c4f60"
+          "file": "data/sources/imperialism/updates/20261203T155348Z/team-21-3.json.gz",
+          "sha256": "98354071a8256702f32963d5533b721a0068080980a224a16750669704be1cf6"
         },
         {
           "url": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/teams/23/schedule?season=2026&seasontype=2",
-          "file": "data/sources/imperialism/updates/20261202T114951Z/team-23-2.json.gz",
-          "sha256": "9e3597a6a30d56e483c95f4f77c4f9a357a87b0d6e2a39c7a794e0dc97eaac5d"
+          "file": "data/sources/imperialism/updates/20261203T155348Z/team-23-2.json.gz",
+          "sha256": "7066dec993a0dbbd7179442927171fd2cbce39dbb23a30c909e3825e08ae42d9"
         },
         {
           "url": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/teams/23/schedule?season=2026&seasontype=3",
-          "file": "data/sources/imperialism/updates/20261202T114951Z/team-23-3.json.gz",
-          "sha256": "cb2a216b391b5f3353dbb5e773a0497f3cd2b23a49ed533e808bc89219a35b02"
+          "file": "data/sources/imperialism/updates/20261203T155348Z/team-23-3.json.gz",
+          "sha256": "063b907cee2a007a78d404dbc82f8c32543ca508751b6c53c8eafa366d919c41"
         },
         {
           "url": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/teams/24/schedule?season=2026&seasontype=2",
-          "file": "data/sources/imperialism/updates/20261202T114951Z/team-24-2.json.gz",
-          "sha256": "b3e52c202aa758cc05cd9d364caf035192557671e3a91dd12ab441efadf5304a"
+          "file": "data/sources/imperialism/updates/20261203T155348Z/team-24-2.json.gz",
+          "sha256": "84c852e5c448da5eb4527c99663a5687981fd8fa370d45b551548cb1d5502923"
         },
         {
           "url": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/teams/24/schedule?season=2026&seasontype=3",
-          "file": "data/sources/imperialism/updates/20261202T114951Z/team-24-3.json.gz",
-          "sha256": "d92a09291f250f8dfb7dfd1a6153e757bb4b5cf0cea74c1eef81500057e51241"
+          "file": "data/sources/imperialism/updates/20261203T155348Z/team-24-3.json.gz",
+          "sha256": "0dba6f5e2bbcaa15a509985210339bcbbb9892df8c3fd0290029ec3440282730"
         },
         {
           "url": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/teams/25/schedule?season=2026&seasontype=2",
-          "file": "data/sources/imperialism/updates/20261202T114951Z/team-25-2.json.gz",
-          "sha256": "d44825b7b7705a27cd0e4b69cd5fcc8383eb4ff89639d487682db492832745a3"
+          "file": "data/sources/imperialism/updates/20261203T155348Z/team-25-2.json.gz",
+          "sha256": "649bc4366cde3ffb25bf27d39d9cbba332ac12734274706977b916d67ffe8334"
         },
         {
           "url": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/teams/25/schedule?season=2026&seasontype=3",
-          "file": "data/sources/imperialism/updates/20261202T114951Z/team-25-3.json.gz",
-          "sha256": "d650818f08bf2fab13df0a9a72f57fb681909d980a268d6feb7908a0b0143f5e"
+          "file": "data/sources/imperialism/updates/20261203T155348Z/team-25-3.json.gz",
+          "sha256": "eed37b3f89167911f89badb9076e62568ec49370d559d4332b41c059984d2900"
         },
         {
           "url": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/teams/26/schedule?season=2026&seasontype=2",
-          "file": "data/sources/imperialism/updates/20261202T114951Z/team-26-2.json.gz",
-          "sha256": "e63776371208c075f1b032229ad6a2067bbc297202fd706100b6a75f40d976a6"
+          "file": "data/sources/imperialism/updates/20261203T155348Z/team-26-2.json.gz",
+          "sha256": "78c5a689c7d1bd032edbef6a00288a79aeb7f3cfdc77630f7465b54186afa85e"
         },
         {
           "url": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/teams/26/schedule?season=2026&seasontype=3",
-          "file": "data/sources/imperialism/updates/20261202T114951Z/team-26-3.json.gz",
-          "sha256": "fec065ed8446e29b5991b617346790fd9c53098d69a9b4adab4a8066e2533d31"
+          "file": "data/sources/imperialism/updates/20261203T155348Z/team-26-3.json.gz",
+          "sha256": "4d316dcb3e09908bc934e466a7c3dd8e191675834407acae332a5f7a7e72adc3"
         },
         {
           "url": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/teams/30/schedule?season=2026&seasontype=2",
-          "file": "data/sources/imperialism/updates/20261202T114951Z/team-30-2.json.gz",
-          "sha256": "fcace5dc3816c78362ca0878e9b8fc7483f720fe7c04a84787303c6b734fdbe0"
+          "file": "data/sources/imperialism/updates/20261203T155348Z/team-30-2.json.gz",
+          "sha256": "fc79ecd46145981641051d3e974cb0a4285f7a8bc6198b44cb46e65129d3802e"
         },
         {
           "url": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/teams/30/schedule?season=2026&seasontype=3",
-          "file": "data/sources/imperialism/updates/20261202T114951Z/team-30-3.json.gz",
-          "sha256": "28dcae22022295533d10343fe3e20af64701f90c218af96fb75264d2b76c8943"
+          "file": "data/sources/imperialism/updates/20261203T155348Z/team-30-3.json.gz",
+          "sha256": "3819c695ec70e8d9007ff29707a34612c87d333254180b1ebadb9d369c443858"
         },
         {
           "url": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/teams/36/schedule?season=2026&seasontype=2",
-          "file": "data/sources/imperialism/updates/20261202T114951Z/team-36-2.json.gz",
-          "sha256": "8d938e398ca9efb77955206ccb0234f979e02ae39c58a0555571805239a95006"
+          "file": "data/sources/imperialism/updates/20261203T155348Z/team-36-2.json.gz",
+          "sha256": "652da0d808b6be4736cdf33e89faeca81f182d837bad4d36f5eba997bf0ca24b"
         },
         {
           "url": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/teams/36/schedule?season=2026&seasontype=3",
-          "file": "data/sources/imperialism/updates/20261202T114951Z/team-36-3.json.gz",
-          "sha256": "0c63a2e9b0f56c250bcde62ddc59a86995208274825a7714c00e26ca05c0a95e"
+          "file": "data/sources/imperialism/updates/20261203T155348Z/team-36-3.json.gz",
+          "sha256": "1ae3e0bc73334c71e4f039db1c22deba89bc612a9144869d1877cdd0c65b4783"
         },
         {
           "url": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/teams/38/schedule?season=2026&seasontype=2",
-          "file": "data/sources/imperialism/updates/20261202T114951Z/team-38-2.json.gz",
-          "sha256": "7bbe6076c194cfd5a615a5f2376b7e844deb744cb78662958de28ec1c7f5104a"
+          "file": "data/sources/imperialism/updates/20261203T155348Z/team-38-2.json.gz",
+          "sha256": "13741cb42a2149dbe85087f7f23f3ef7b0757eb7a727a11da1bbf535f10f1259"
         },
         {
           "url": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/teams/38/schedule?season=2026&seasontype=3",
-          "file": "data/sources/imperialism/updates/20261202T114951Z/team-38-3.json.gz",
-          "sha256": "a7cf90d237c81696b2d2b8a0415b7c19702e6179405f28a9a48c17bc44fa9577"
+          "file": "data/sources/imperialism/updates/20261203T155348Z/team-38-3.json.gz",
+          "sha256": "6ca8f8de1dd74b7a45d26d49abecb40d4e516c95009dad0d32e8126baa91033a"
         },
         {
           "url": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/teams/41/schedule?season=2026&seasontype=2",
-          "file": "data/sources/imperialism/updates/20261202T114951Z/team-41-2.json.gz",
-          "sha256": "47903e88347f71b2a71245b6c4baecbbb1185ad287f44eb58a8490de0bf361a9"
+          "file": "data/sources/imperialism/updates/20261203T155348Z/team-41-2.json.gz",
+          "sha256": "ae407f627518e5161235b8f385e934b6eaba17c485239010b0b6153043b90f71"
         },
         {
           "url": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/teams/41/schedule?season=2026&seasontype=3",
-          "file": "data/sources/imperialism/updates/20261202T114951Z/team-41-3.json.gz",
-          "sha256": "5cfdbd547d63a7e91424f7b0e0eb1dd7d0ce9f984e530e5d1723b3bb652974c6"
+          "file": "data/sources/imperialism/updates/20261203T155348Z/team-41-3.json.gz",
+          "sha256": "9e40490450365b0fdf549dcbfd8ce9282412558779ebbc02cfc11e83010986dc"
         },
         {
           "url": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/teams/48/schedule?season=2026&seasontype=2",
-          "file": "data/sources/imperialism/updates/20261202T114951Z/team-48-2.json.gz",
-          "sha256": "b52c41f5d7dc287fcd5743281821bca4e77f15d0cc6cc9321540a370df212643"
+          "file": "data/sources/imperialism/updates/20261203T155348Z/team-48-2.json.gz",
+          "sha256": "25559cf7c23d4e849a9d213176c4b52cda718d932334c0ed65c11e03a79ec60f"
         },
         {
           "url": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/teams/48/schedule?season=2026&seasontype=3",
-          "file": "data/sources/imperialism/updates/20261202T114951Z/team-48-3.json.gz",
-          "sha256": "0252e943adc2f9f2b3525ff8d4787502af59d3eea2403e51c55d087124684cdc"
+          "file": "data/sources/imperialism/updates/20261203T155348Z/team-48-3.json.gz",
+          "sha256": "bbf4f5b93f9cf3b34c8806d7f920686c23fb82b18a5a5cbdc6f51170b0428672"
         },
         {
           "url": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/teams/52/schedule?season=2026&seasontype=2",
-          "file": "data/sources/imperialism/updates/20261202T114951Z/team-52-2.json.gz",
-          "sha256": "277294bfbd521cc8901b834fff1e1d675db800b6b76ca7795355135a1dd69986"
+          "file": "data/sources/imperialism/updates/20261203T155348Z/team-52-2.json.gz",
+          "sha256": "e61ab251115fd6592ea9552742fd0184e008ae18cc7cfa84e77b5715c9432d42"
         },
         {
           "url": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/teams/52/schedule?season=2026&seasontype=3",
-          "file": "data/sources/imperialism/updates/20261202T114951Z/team-52-3.json.gz",
-          "sha256": "5e73bdd5021306a05ee734b43d661cc7a3d794fefabef9b0a43826e6ed8b1c5e"
+          "file": "data/sources/imperialism/updates/20261203T155348Z/team-52-3.json.gz",
+          "sha256": "4c9e53be37ccaa3292d23f0c4197e3a74e535bb95a89af4a6debdf31672bef31"
         },
         {
           "url": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/teams/55/schedule?season=2026&seasontype=2",
-          "file": "data/sources/imperialism/updates/20261202T114951Z/team-55-2.json.gz",
-          "sha256": "87c6e33dbc640c00a12eb278da90a7ac35097322dce1536d9e67c0029153561a"
+          "file": "data/sources/imperialism/updates/20261203T155348Z/team-55-2.json.gz",
+          "sha256": "204321ce36b6f4d2159f9401e2c431f4c0698d517abcae3b6f94d19e7112b82b"
         },
         {
           "url": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/teams/55/schedule?season=2026&seasontype=3",
-          "file": "data/sources/imperialism/updates/20261202T114951Z/team-55-3.json.gz",
-          "sha256": "398e83aa485e36a6073192002c0d96f9d3660558a6b5b7b3aa836c1e0a2b09c2"
+          "file": "data/sources/imperialism/updates/20261203T155348Z/team-55-3.json.gz",
+          "sha256": "02278063ca758a82f78ea40f521240440f71878759e793c848b7679c38be1ae9"
         },
         {
           "url": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/teams/57/schedule?season=2026&seasontype=2",
-          "file": "data/sources/imperialism/updates/20261202T114951Z/team-57-2.json.gz",
-          "sha256": "f672de91ac6ac40a1644d54688f84c0d831af4e36fab7bf2621cf20a8dee2f12"
+          "file": "data/sources/imperialism/updates/20261203T155348Z/team-57-2.json.gz",
+          "sha256": "75b39b9e1df3fb8ee8f873b983481489914ceb0f600ba21878a68b9dd7b28c85"
         },
         {
           "url": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/teams/57/schedule?season=2026&seasontype=3",
-          "file": "data/sources/imperialism/updates/20261202T114951Z/team-57-3.json.gz",
-          "sha256": "708050238c0abf4513d80d582727bbaaa69ddeee4fa8d99d8b52207e7e5d0dbb"
+          "file": "data/sources/imperialism/updates/20261203T155348Z/team-57-3.json.gz",
+          "sha256": "8adc1de997b5865934fcd8cc5806f81471b576c2e1f43fa63e372c9ff245840d"
         },
         {
           "url": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/teams/58/schedule?season=2026&seasontype=2",
-          "file": "data/sources/imperialism/updates/20261202T114951Z/team-58-2.json.gz",
-          "sha256": "dd5e36554ca7654d4ce973dd6a420f377b9aacb3e1071f303f05270479bfba75"
+          "file": "data/sources/imperialism/updates/20261203T155348Z/team-58-2.json.gz",
+          "sha256": "0a46c960cfe57f54fa8f6081ffd28d00d18a0dcc98f7567e6400fb093f403637"
         },
         {
           "url": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/teams/58/schedule?season=2026&seasontype=3",
-          "file": "data/sources/imperialism/updates/20261202T114951Z/team-58-3.json.gz",
-          "sha256": "7147c0e343619aa68f2e42f7ee5d2c4c8c7e4565de5a946fe3a92def3bc4ef62"
+          "file": "data/sources/imperialism/updates/20261203T155348Z/team-58-3.json.gz",
+          "sha256": "5b655c7b9bed02f4feaa9809c9a42e257ba017b26dfece4e3dc19abb14f864d3"
         },
         {
           "url": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/teams/59/schedule?season=2026&seasontype=2",
-          "file": "data/sources/imperialism/updates/20261202T114951Z/team-59-2.json.gz",
-          "sha256": "05e04bf4206883df187089564b6cc8f0152f02fa741642d35f9e32a5ba35f8ea"
+          "file": "data/sources/imperialism/updates/20261203T155348Z/team-59-2.json.gz",
+          "sha256": "3299d1f45ec7a111cbfce9a17190ce43d51374b68c3070ba4c705dee3829c312"
         },
         {
           "url": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/teams/59/schedule?season=2026&seasontype=3",
-          "file": "data/sources/imperialism/updates/20261202T114951Z/team-59-3.json.gz",
-          "sha256": "7889b0729717b889142d417d7eb6acb66c51f76a9fafa45f7d0d96d5cdf2bf52"
+          "file": "data/sources/imperialism/updates/20261203T155348Z/team-59-3.json.gz",
+          "sha256": "8d912b20f10db0f4809517f1cf3a77f2450b746230782c66cc14e58903eb2042"
         },
         {
           "url": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/teams/61/schedule?season=2026&seasontype=2",
-          "file": "data/sources/imperialism/updates/20261202T114951Z/team-61-2.json.gz",
-          "sha256": "5f1f34ddc12cfe27b4e6a8821831a88adf61354aa22e886a0000e8f1bf0c62b3"
+          "file": "data/sources/imperialism/updates/20261203T155348Z/team-61-2.json.gz",
+          "sha256": "9b85c52a9d5e6a080585e028a35b827f05ffc51d40e50c5b9cc8f95c4a119e0c"
         },
         {
           "url": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/teams/61/schedule?season=2026&seasontype=3",
-          "file": "data/sources/imperialism/updates/20261202T114951Z/team-61-3.json.gz",
-          "sha256": "692799dedef7fb52d0ff24c07e6030b176cf033d22cb45c0f4f2f5a8ca5ee2b2"
+          "file": "data/sources/imperialism/updates/20261203T155348Z/team-61-3.json.gz",
+          "sha256": "d718a45706aa91a57938e79c483f51d7b7bc2080876e3621866eaa6356ff8a15"
         },
         {
           "url": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/teams/62/schedule?season=2026&seasontype=2",
-          "file": "data/sources/imperialism/updates/20261202T114951Z/team-62-2.json.gz",
-          "sha256": "047ac5205f7f8437d33830a99d3646d339c17f8175d4e4acd75ccfa7768b3704"
+          "file": "data/sources/imperialism/updates/20261203T155348Z/team-62-2.json.gz",
+          "sha256": "d5ec18e0fbd8c25ddfb787f86c10762c8ba1f35571e0f89494e5f869fad3b87c"
         },
         {
           "url": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/teams/62/schedule?season=2026&seasontype=3",
-          "file": "data/sources/imperialism/updates/20261202T114951Z/team-62-3.json.gz",
-          "sha256": "ab8064d4480496b42dc3c50ff709fc80563aeb2bbdaa88c758bfa2f5b0b72d6d"
+          "file": "data/sources/imperialism/updates/20261203T155348Z/team-62-3.json.gz",
+          "sha256": "c72751a667c34dda6d25889d79d8c032bfcc606fe8ca7f19ad1f98cb853120f8"
         },
         {
           "url": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/teams/66/schedule?season=2026&seasontype=2",
-          "file": "data/sources/imperialism/updates/20261202T114951Z/team-66-2.json.gz",
-          "sha256": "a43c4a3b5a96b30b35b042df8d687daa37e664f35e23cb925038f1bffb5c0800"
+          "file": "data/sources/imperialism/updates/20261203T155348Z/team-66-2.json.gz",
+          "sha256": "12db2c0e15778b1120aed5e0a242b5be3e077a0d5cfb958afcbf0d64f5271250"
         },
         {
           "url": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/teams/66/schedule?season=2026&seasontype=3",
-          "file": "data/sources/imperialism/updates/20261202T114951Z/team-66-3.json.gz",
-          "sha256": "41221a6525e86c784d6d8987ae331ca87d4a20a461956d92697245fe8c9f6003"
+          "file": "data/sources/imperialism/updates/20261203T155348Z/team-66-3.json.gz",
+          "sha256": "6c49f165541f35ed3c9a702c830f093e0184aeaa043f447cf3ac4017b3b4fcca"
         },
         {
           "url": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/teams/68/schedule?season=2026&seasontype=2",
-          "file": "data/sources/imperialism/updates/20261202T114951Z/team-68-2.json.gz",
-          "sha256": "12ce00d76992d797932966f1ce6dd588b7d8d761476b8c4161f7cc8bb145363d"
+          "file": "data/sources/imperialism/updates/20261203T155348Z/team-68-2.json.gz",
+          "sha256": "cfa57989702e34c5eda10af32ba8143b80ec49616295b5630508e744a66b7a9b"
         },
         {
           "url": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/teams/68/schedule?season=2026&seasontype=3",
-          "file": "data/sources/imperialism/updates/20261202T114951Z/team-68-3.json.gz",
-          "sha256": "6d7c01044a59ca62091c234ae27910d26caec5aecdc0ea3dd18d49c48ed2c90f"
+          "file": "data/sources/imperialism/updates/20261203T155348Z/team-68-3.json.gz",
+          "sha256": "2f94bb2b32fd50b503b9648fecfe12711296d196816658cc843e097ba5fa156d"
         },
         {
           "url": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/teams/77/schedule?season=2026&seasontype=2",
-          "file": "data/sources/imperialism/updates/20261202T114951Z/team-77-2.json.gz",
-          "sha256": "9eb251cad0926cc1999b9247fae73a680c643bf8877b951ea9d45775f6084b65"
+          "file": "data/sources/imperialism/updates/20261203T155348Z/team-77-2.json.gz",
+          "sha256": "c89bdad1f7c574dcfe6beb831c88865b1792dabb6d34d83fd6f3d26b46a878e4"
         },
         {
           "url": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/teams/77/schedule?season=2026&seasontype=3",
-          "file": "data/sources/imperialism/updates/20261202T114951Z/team-77-3.json.gz",
-          "sha256": "601075ba49f01cf1939526e4a074afaea6c9ca13a606677c81124398b876f4f4"
+          "file": "data/sources/imperialism/updates/20261203T155348Z/team-77-3.json.gz",
+          "sha256": "d5b7198f905e9a2bd03f8045ab1df220b92d2f816a9c8cab40053831e7ee26fc"
         },
         {
           "url": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/teams/84/schedule?season=2026&seasontype=2",
-          "file": "data/sources/imperialism/updates/20261202T114951Z/team-84-2.json.gz",
-          "sha256": "9f9f3e7c07cd7538f0f3254ba62c230a83d3386bccabfa2d3c854d385cc3cadb"
+          "file": "data/sources/imperialism/updates/20261203T155348Z/team-84-2.json.gz",
+          "sha256": "f40d44f025c26a2ada8121785d9400c4d8c15acebe1d15d017ced5da3b6ca414"
         },
         {
           "url": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/teams/84/schedule?season=2026&seasontype=3",
-          "file": "data/sources/imperialism/updates/20261202T114951Z/team-84-3.json.gz",
-          "sha256": "f51fe64a952597c20510861a7634c4d18a18f874daf457d5edaeb7ad2cee3554"
+          "file": "data/sources/imperialism/updates/20261203T155348Z/team-84-3.json.gz",
+          "sha256": "c87bd744b407e7830affd90cbd7b82fd69be2dec9971c60fcdb352ad0e7f406b"
         },
         {
           "url": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/teams/87/schedule?season=2026&seasontype=2",
-          "file": "data/sources/imperialism/updates/20261202T114951Z/team-87-2.json.gz",
-          "sha256": "e93bf304e909e920c4cb57c44a8f629f5ade4f1dedb6f7448b09cf6121e0f13e"
+          "file": "data/sources/imperialism/updates/20261203T155348Z/team-87-2.json.gz",
+          "sha256": "82cf3712759e9385ba930bc5d49338a8896817f0e4e09198f2c09b98259848a4"
         },
         {
           "url": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/teams/87/schedule?season=2026&seasontype=3",
-          "file": "data/sources/imperialism/updates/20261202T114951Z/team-87-3.json.gz",
-          "sha256": "940005829a3d2fe83f57aabbea0c1b7258ee497069dffd971148eecce43328ba"
+          "file": "data/sources/imperialism/updates/20261203T155348Z/team-87-3.json.gz",
+          "sha256": "121127f5dd5be12881654d792009d6add9aa8247381acd60c22af3c3b6c6d0a3"
         },
         {
           "url": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/teams/96/schedule?season=2026&seasontype=2",
-          "file": "data/sources/imperialism/updates/20261202T114951Z/team-96-2.json.gz",
-          "sha256": "221b154e943ace0b8941034bab31f037afee869ea89bd067d4f47ee104a81a80"
+          "file": "data/sources/imperialism/updates/20261203T155348Z/team-96-2.json.gz",
+          "sha256": "5acf8b50b222a5f719f23787eae137a80e603289bbb013f29ec453e26f8a2338"
         },
         {
           "url": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/teams/96/schedule?season=2026&seasontype=3",
-          "file": "data/sources/imperialism/updates/20261202T114951Z/team-96-3.json.gz",
-          "sha256": "6e42f9844033052105195bda0e150055e53c2b6a089841eea9aa461e58757197"
+          "file": "data/sources/imperialism/updates/20261203T155348Z/team-96-3.json.gz",
+          "sha256": "48edcbd872e796f4363137e7ff7736786136fc6fce3c4e0e1ad99b11433378b2"
         },
         {
           "url": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/teams/97/schedule?season=2026&seasontype=2",
-          "file": "data/sources/imperialism/updates/20261202T114951Z/team-97-2.json.gz",
-          "sha256": "a4cafc9bd0ea6c725c819b85c07e733fac0ba88bc866733e77b8a3473a15de6a"
+          "file": "data/sources/imperialism/updates/20261203T155348Z/team-97-2.json.gz",
+          "sha256": "60c3b13364f33acf4a47b8ee6dba980635c305cdc00007fae7c594c64da0e703"
         },
         {
           "url": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/teams/97/schedule?season=2026&seasontype=3",
-          "file": "data/sources/imperialism/updates/20261202T114951Z/team-97-3.json.gz",
-          "sha256": "25056b672b12ea1c76b7f45b69416ea0c4b6676b075af77d23b761b47d75f78e"
+          "file": "data/sources/imperialism/updates/20261203T155348Z/team-97-3.json.gz",
+          "sha256": "45307127a988ed82184f2b3b6da66c306b38a54265da1a474002cf6b90477894"
         },
         {
           "url": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/teams/98/schedule?season=2026&seasontype=2",
-          "file": "data/sources/imperialism/updates/20261202T114951Z/team-98-2.json.gz",
-          "sha256": "ddadfc34f3ec7229d3b0dca558f9c0dad98a43c144dcc41fcba2b5059b704e76"
+          "file": "data/sources/imperialism/updates/20261203T155348Z/team-98-2.json.gz",
+          "sha256": "2da5bc8991fd3d9f31c9a023d74db10722cff13c6a5a6618839dfabc1f3d3aef"
         },
         {
           "url": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/teams/98/schedule?season=2026&seasontype=3",
-          "file": "data/sources/imperialism/updates/20261202T114951Z/team-98-3.json.gz",
-          "sha256": "4882173f0d7749da52826de33ac6cce1954887245c8128e4afed9f969ccf9477"
+          "file": "data/sources/imperialism/updates/20261203T155348Z/team-98-3.json.gz",
+          "sha256": "2f34370b06cb30306c607884b74cc085ebfdd9df0f6d4f335985cdcdc322d2c4"
         },
         {
           "url": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/teams/99/schedule?season=2026&seasontype=2",
-          "file": "data/sources/imperialism/updates/20261202T114951Z/team-99-2.json.gz",
-          "sha256": "c22a164603dc2b05e7b051ded99988979e16215eb58287e71005cfd3f18cb9af"
+          "file": "data/sources/imperialism/updates/20261203T155348Z/team-99-2.json.gz",
+          "sha256": "61a09eb0f66abf6663642afbe6e51d143820da6810c04809e87cb8d19440f23c"
         },
         {
           "url": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/teams/99/schedule?season=2026&seasontype=3",
-          "file": "data/sources/imperialism/updates/20261202T114951Z/team-99-3.json.gz",
-          "sha256": "492886e43529339fb9c0c9637a3bf0f83d44584faa194fd8dff39938fad96a43"
+          "file": "data/sources/imperialism/updates/20261203T155348Z/team-99-3.json.gz",
+          "sha256": "85c296184774ceb177e424bb81b407f8f6f45377a5cb6975b2298185851019f2"
         },
         {
           "url": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/teams/103/schedule?season=2026&seasontype=2",
-          "file": "data/sources/imperialism/updates/20261202T114951Z/team-103-2.json.gz",
-          "sha256": "76ee25929b9c1e9c1f8b2e0380f8c6830c067c5cdb18bfb7da0122b49ffeccfd"
+          "file": "data/sources/imperialism/updates/20261203T155348Z/team-103-2.json.gz",
+          "sha256": "cbf505c34eb993e7b38d6be7619b35ab155f3c32ec8786408a1bc01be39f958d"
         },
         {
           "url": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/teams/103/schedule?season=2026&seasontype=3",
-          "file": "data/sources/imperialism/updates/20261202T114951Z/team-103-3.json.gz",
-          "sha256": "668bb04b223f9e7ea76547832f975524483956a7efc16605efaab683812e31fb"
+          "file": "data/sources/imperialism/updates/20261203T155348Z/team-103-3.json.gz",
+          "sha256": "2c0ab69291b7dbc870d5994b44b70b44c177400433c4ab7b0e77010e6052b3b2"
         },
         {
           "url": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/teams/113/schedule?season=2026&seasontype=2",
-          "file": "data/sources/imperialism/updates/20261202T114951Z/team-113-2.json.gz",
-          "sha256": "c542d2e77b0698093d7189abe70d5fc72a4634f973823bc98e5ac4bd262d12b1"
+          "file": "data/sources/imperialism/updates/20261203T155348Z/team-113-2.json.gz",
+          "sha256": "460c9109e13b257a5aa8cccb0b38302817dceb2fc5e9a0521c8806f6c268ce52"
         },
         {
           "url": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/teams/113/schedule?season=2026&seasontype=3",
-          "file": "data/sources/imperialism/updates/20261202T114951Z/team-113-3.json.gz",
-          "sha256": "23d0c0aa001d1cf24e8cfb45f9d793cb4e5ed724120949a58bf8479a608ad1d0"
+          "file": "data/sources/imperialism/updates/20261203T155348Z/team-113-3.json.gz",
+          "sha256": "3139f5ba12ab878cea0eefa8b628384a705bd2cf485d98f542e42f8e95d02d9f"
         },
         {
           "url": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/teams/120/schedule?season=2026&seasontype=2",
-          "file": "data/sources/imperialism/updates/20261202T114951Z/team-120-2.json.gz",
-          "sha256": "d2d5c64599fd90f6995cb822c6a11190202e31ad787931d0556e823b4026d069"
+          "file": "data/sources/imperialism/updates/20261203T155348Z/team-120-2.json.gz",
+          "sha256": "4a3b3afc62f9090d03dadcfbabf6a538bb756323e8763af930e62a8fb119789b"
         },
         {
           "url": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/teams/120/schedule?season=2026&seasontype=3",
-          "file": "data/sources/imperialism/updates/20261202T114951Z/team-120-3.json.gz",
-          "sha256": "793eef2dea5705d4ff90ccc190863549da30dd489e297223f7145a661f9c8102"
+          "file": "data/sources/imperialism/updates/20261203T155348Z/team-120-3.json.gz",
+          "sha256": "8967380a9fc7ab4bc13f32f2c9ffa650e2c172f02bbb0a0a8759dfa488e82799"
         },
         {
           "url": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/teams/127/schedule?season=2026&seasontype=2",
-          "file": "data/sources/imperialism/updates/20261202T114951Z/team-127-2.json.gz",
-          "sha256": "6b3d47e31439341a2a689c37185be2d53e952b07d6fe435db5b3cf71fb7a88e1"
+          "file": "data/sources/imperialism/updates/20261203T155348Z/team-127-2.json.gz",
+          "sha256": "763bda987d2073d8344ef97ba60b76e892c8006c8baf20568d563c4ccf7bce9e"
         },
         {
           "url": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/teams/127/schedule?season=2026&seasontype=3",
-          "file": "data/sources/imperialism/updates/20261202T114951Z/team-127-3.json.gz",
-          "sha256": "190435fde508386b4be10bde698eea3119b5d9033303cf2e7115629f23536b93"
+          "file": "data/sources/imperialism/updates/20261203T155348Z/team-127-3.json.gz",
+          "sha256": "eb1df43bc4d3e3887eb0c130726d4573be5df13a3f4965fac51a197eeebdaeee"
         },
         {
           "url": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/teams/130/schedule?season=2026&seasontype=2",
-          "file": "data/sources/imperialism/updates/20261202T114951Z/team-130-2.json.gz",
-          "sha256": "fdc0e15e9f836ac1bf32c31bb842a0397ea0308a0b3520481cd29234cb72ea50"
+          "file": "data/sources/imperialism/updates/20261203T155348Z/team-130-2.json.gz",
+          "sha256": "f3baf31ddfc5c634e515828e5855b399d2860502bdbfe8f9a2d8ce3ab69c8e51"
         },
         {
           "url": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/teams/130/schedule?season=2026&seasontype=3",
-          "file": "data/sources/imperialism/updates/20261202T114951Z/team-130-3.json.gz",
-          "sha256": "cfd88e81bb81aa5053e7f199673636607b59725d720d3521a044f142faba709d"
+          "file": "data/sources/imperialism/updates/20261203T155348Z/team-130-3.json.gz",
+          "sha256": "da3733c0dcbddb1f2a6729ae5eb01977698906a122693dd3695a1eddeeca456c"
         },
         {
           "url": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/teams/135/schedule?season=2026&seasontype=2",
-          "file": "data/sources/imperialism/updates/20261202T114951Z/team-135-2.json.gz",
-          "sha256": "7827e8ef22637142067ece018ce1e5d73eadab883fbb84559a9d0df0e23d13ee"
+          "file": "data/sources/imperialism/updates/20261203T155348Z/team-135-2.json.gz",
+          "sha256": "a1d2eb85715282bd11809acc92ead7ea6df057cdd291be7699cb49407745bf16"
         },
         {
           "url": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/teams/135/schedule?season=2026&seasontype=3",
-          "file": "data/sources/imperialism/updates/20261202T114951Z/team-135-3.json.gz",
-          "sha256": "91c6f6099ac0c37a13a338bfe08c153cd7d56eb0cf393261c46ce6906d01a8f6"
+          "file": "data/sources/imperialism/updates/20261203T155348Z/team-135-3.json.gz",
+          "sha256": "db3408d996824059a9f020f8d95ab151f1c04f9009162320d7f4263668a280e6"
         },
         {
           "url": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/teams/142/schedule?season=2026&seasontype=2",
-          "file": "data/sources/imperialism/updates/20261202T114951Z/team-142-2.json.gz",
-          "sha256": "018b72bedb5756babec60276eabb995cc396fecd83b8dffa9d627f9b8b8b80bb"
+          "file": "data/sources/imperialism/updates/20261203T155348Z/team-142-2.json.gz",
+          "sha256": "347cb90bada72cfe47c163310462e2ab5e23ad49766309440db493bcec6ad64a"
         },
         {
           "url": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/teams/142/schedule?season=2026&seasontype=3",
-          "file": "data/sources/imperialism/updates/20261202T114951Z/team-142-3.json.gz",
-          "sha256": "9fe51c3fb143d5e83a4f95e49e330ad1eb7468c74fd11ff32d091a6ac81e351c"
+          "file": "data/sources/imperialism/updates/20261203T155348Z/team-142-3.json.gz",
+          "sha256": "de923872da59ef9115abb6f2206311819038884f1d1a96c64f39321205b06eba"
         },
         {
           "url": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/teams/145/schedule?season=2026&seasontype=2",
-          "file": "data/sources/imperialism/updates/20261202T114951Z/team-145-2.json.gz",
-          "sha256": "e171296f50d148a1f4648d1ecd688e4c2cef015a7cb2f6d263638e1d1d1f9ba0"
+          "file": "data/sources/imperialism/updates/20261203T155348Z/team-145-2.json.gz",
+          "sha256": "dd5b5ca83ec1a280af689b788aea6d44087b12415194fb55335c58c0464ffb9a"
         },
         {
           "url": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/teams/145/schedule?season=2026&seasontype=3",
-          "file": "data/sources/imperialism/updates/20261202T114951Z/team-145-3.json.gz",
-          "sha256": "08ab4aa6568199c68715da547a10b2df09470b90eabd33f3f1e83f9e55420869"
+          "file": "data/sources/imperialism/updates/20261203T155348Z/team-145-3.json.gz",
+          "sha256": "b7d6c54a9b6abb8cf6d90f69ab5e54b2402e60993577280e643b068cb3f30917"
         },
         {
           "url": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/teams/150/schedule?season=2026&seasontype=2",
-          "file": "data/sources/imperialism/updates/20261202T114951Z/team-150-2.json.gz",
-          "sha256": "64bbf9d5b7bfb7657b8fc9ccd819384b1da9aa22dd16bfa71f21762f8da17f50"
+          "file": "data/sources/imperialism/updates/20261203T155348Z/team-150-2.json.gz",
+          "sha256": "e2f551124c2f8ea5db3a755c3c92e32a1a9f5155dec16894d0d73207a0af4015"
         },
         {
           "url": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/teams/150/schedule?season=2026&seasontype=3",
-          "file": "data/sources/imperialism/updates/20261202T114951Z/team-150-3.json.gz",
-          "sha256": "0cac2edad862628e236ca377b0dd1a8485d0fa44320ff869096321f3b9d9918d"
+          "file": "data/sources/imperialism/updates/20261203T155348Z/team-150-3.json.gz",
+          "sha256": "dd51b9e63c763037d4bc4780457ad3a3d03fd1c554bdcd0ff778f55717eee6e6"
         },
         {
           "url": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/teams/151/schedule?season=2026&seasontype=2",
-          "file": "data/sources/imperialism/updates/20261202T114951Z/team-151-2.json.gz",
-          "sha256": "c7036b8cc8522d948e8c4726a18430e8b91d3b5e50ab9d56e0e03adf92c0f280"
+          "file": "data/sources/imperialism/updates/20261203T155348Z/team-151-2.json.gz",
+          "sha256": "83318fe150eecc453fc76c1bcde6fbec4cf2f62febf929608d75401a7971b83b"
         },
         {
           "url": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/teams/151/schedule?season=2026&seasontype=3",
-          "file": "data/sources/imperialism/updates/20261202T114951Z/team-151-3.json.gz",
-          "sha256": "64b62fff8573446261fc5c98b2ead334dd32c98652868a6cf94c9a6bf32a3215"
+          "file": "data/sources/imperialism/updates/20261203T155348Z/team-151-3.json.gz",
+          "sha256": "ae948e47d141255e3636dbf58a74236bba3a608a4e99cb017b43449585150179"
         },
         {
           "url": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/teams/152/schedule?season=2026&seasontype=2",
-          "file": "data/sources/imperialism/updates/20261202T114951Z/team-152-2.json.gz",
-          "sha256": "4be45d48782065ab4c96397bc96c00ec77dde1634f1216d85065c352083c0be0"
+          "file": "data/sources/imperialism/updates/20261203T155348Z/team-152-2.json.gz",
+          "sha256": "d11315c4635ad489b199e3783914d6d7fbe2b58caed65c5b70651a041188249b"
         },
         {
           "url": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/teams/152/schedule?season=2026&seasontype=3",
-          "file": "data/sources/imperialism/updates/20261202T114951Z/team-152-3.json.gz",
-          "sha256": "339ffd2a2677e640ef5bac734f191111d97e3a9723a0974a8febb0ee5f05b837"
+          "file": "data/sources/imperialism/updates/20261203T155348Z/team-152-3.json.gz",
+          "sha256": "41caf1e48cf53630b48e1c2b26dc3cdb122a440d51cd01196b9dfcb084c2bf5a"
         },
         {
           "url": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/teams/153/schedule?season=2026&seasontype=2",
-          "file": "data/sources/imperialism/updates/20261202T114951Z/team-153-2.json.gz",
-          "sha256": "93fe1fc1326e68ecc797601962923a18f20a4c78a0c54b1d4888e4d12640fa5d"
+          "file": "data/sources/imperialism/updates/20261203T155348Z/team-153-2.json.gz",
+          "sha256": "268bf863e94fe48eaf80f83c57434d656e1547af75c42760acb6d3fb735c2a47"
         },
         {
           "url": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/teams/153/schedule?season=2026&seasontype=3",
-          "file": "data/sources/imperialism/updates/20261202T114951Z/team-153-3.json.gz",
-          "sha256": "7bc9b34ab90c29638c1a6bbeb445fee3c7a44944c4027a1378f75322e84e5983"
+          "file": "data/sources/imperialism/updates/20261203T155348Z/team-153-3.json.gz",
+          "sha256": "3df536a6e1e7575838c2c97ff1329860656a1e6a0ba04b3cd13bc89043db2d79"
         },
         {
           "url": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/teams/154/schedule?season=2026&seasontype=2",
-          "file": "data/sources/imperialism/updates/20261202T114951Z/team-154-2.json.gz",
-          "sha256": "c4dd102a862301e916f1c9b056c97822690f0483cc23c604f90414572c6c5516"
+          "file": "data/sources/imperialism/updates/20261203T155348Z/team-154-2.json.gz",
+          "sha256": "ca7d44b3c272515fb81fe2d42207de55145e23b2dd9bbb56bf1a31bae8727bb1"
         },
         {
           "url": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/teams/154/schedule?season=2026&seasontype=3",
-          "file": "data/sources/imperialism/updates/20261202T114951Z/team-154-3.json.gz",
-          "sha256": "badeed551f90eee2bb12257aa6cf24ab1fdf238c59c87e2337d989ebaf5c7893"
+          "file": "data/sources/imperialism/updates/20261203T155348Z/team-154-3.json.gz",
+          "sha256": "d957beeb04450527a96ee159ffadcd8ee0854b681f96094cbb462339eee0c5c5"
         },
         {
           "url": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/teams/158/schedule?season=2026&seasontype=2",
-          "file": "data/sources/imperialism/updates/20261202T114951Z/team-158-2.json.gz",
-          "sha256": "4e98a963db5210e2c33b9ce4965f649eedeb193b35a5042deedc9d8e25ed879e"
+          "file": "data/sources/imperialism/updates/20261203T155348Z/team-158-2.json.gz",
+          "sha256": "4fd4bdb1ff6fd661a61398480fa7bc8405e9fb301499e35f5f10bc773c5491c0"
         },
         {
           "url": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/teams/158/schedule?season=2026&seasontype=3",
-          "file": "data/sources/imperialism/updates/20261202T114951Z/team-158-3.json.gz",
-          "sha256": "94e910327d9e979bbb416199f81698877b490b3b72058d49ff2810cd3f6585e6"
+          "file": "data/sources/imperialism/updates/20261203T155348Z/team-158-3.json.gz",
+          "sha256": "62bce72ca05d367fdec468062b3a8a76c4e800208af67822945c0995d428f8e8"
         },
         {
           "url": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/teams/164/schedule?season=2026&seasontype=2",
-          "file": "data/sources/imperialism/updates/20261202T114951Z/team-164-2.json.gz",
-          "sha256": "d4afba3e8bf7110f2edff78a77ca7d56b6a7a0489b6756bf5683cdcddcbbb3b6"
+          "file": "data/sources/imperialism/updates/20261203T155348Z/team-164-2.json.gz",
+          "sha256": "a4e51e45bd58646531b05fce0ec6d59470c54519b7abbe39f45afe15c044a872"
         },
         {
           "url": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/teams/164/schedule?season=2026&seasontype=3",
-          "file": "data/sources/imperialism/updates/20261202T114951Z/team-164-3.json.gz",
-          "sha256": "ea39a1feed9e6474dc466aad397f16ca27c5ba238895e4e496386c2c3e757384"
+          "file": "data/sources/imperialism/updates/20261203T155348Z/team-164-3.json.gz",
+          "sha256": "777a1060914605add4cd02137bb0932c9f7a7b3886a24e92a5e775a618aa3c43"
         },
         {
           "url": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/teams/166/schedule?season=2026&seasontype=2",
-          "file": "data/sources/imperialism/updates/20261202T114951Z/team-166-2.json.gz",
-          "sha256": "0e2954f41c54de0a064f062879067a966c83ee02bc2144fdcbb09b71c814f289"
+          "file": "data/sources/imperialism/updates/20261203T155348Z/team-166-2.json.gz",
+          "sha256": "5f5d8d32a2772c2465a2e5e071bedf969c50f516bf811984c0c42d96997a1a45"
         },
         {
           "url": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/teams/166/schedule?season=2026&seasontype=3",
-          "file": "data/sources/imperialism/updates/20261202T114951Z/team-166-3.json.gz",
-          "sha256": "003a87021ad32a7d70bd92884c61dbf1668779d820c78c128e8a0328349371c1"
+          "file": "data/sources/imperialism/updates/20261203T155348Z/team-166-3.json.gz",
+          "sha256": "acdb689a07b0e72c0778c573c80466b0a33bfb9487fa19b342acf75a4bc3779d"
         },
         {
           "url": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/teams/167/schedule?season=2026&seasontype=2",
-          "file": "data/sources/imperialism/updates/20261202T114951Z/team-167-2.json.gz",
-          "sha256": "19737f26090f7d3731f18103b8df6b06d4aeab293c77b669c0d076bfeaa691ed"
+          "file": "data/sources/imperialism/updates/20261203T155348Z/team-167-2.json.gz",
+          "sha256": "e7212e2585bb5a93657f4eb87e7d2227798a2e3f6190afb6130baf39b6301efd"
         },
         {
           "url": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/teams/167/schedule?season=2026&seasontype=3",
-          "file": "data/sources/imperialism/updates/20261202T114951Z/team-167-3.json.gz",
-          "sha256": "6efc1858acf64b8209815fde56c51986174945a9db46d88b2030c66db852e0c7"
+          "file": "data/sources/imperialism/updates/20261203T155348Z/team-167-3.json.gz",
+          "sha256": "7f2a93b32c53d156e3c865938469f33a6ba8a11f373ae95de1d0c626e4f87b60"
         },
         {
           "url": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/teams/183/schedule?season=2026&seasontype=2",
-          "file": "data/sources/imperialism/updates/20261202T114951Z/team-183-2.json.gz",
-          "sha256": "0b5f1627cb1b499b4e0f8e5e7dad3214cbc57ff73a00af62812c91ebd2ccaa73"
+          "file": "data/sources/imperialism/updates/20261203T155348Z/team-183-2.json.gz",
+          "sha256": "7f90c8af3e66acb5f58e7d1a74c6f9a8cf30ee820d713da71fb0ab9bb6100eb2"
         },
         {
           "url": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/teams/183/schedule?season=2026&seasontype=3",
-          "file": "data/sources/imperialism/updates/20261202T114951Z/team-183-3.json.gz",
-          "sha256": "22c4dca077937055c1444894247e62932cf60b1dd4ae740a66f5547706625b16"
+          "file": "data/sources/imperialism/updates/20261203T155348Z/team-183-3.json.gz",
+          "sha256": "9f3aef5bd123565c55025be30d3b05d19bcc7bf8465b7723a4d2f7785c839b83"
         },
         {
           "url": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/teams/189/schedule?season=2026&seasontype=2",
-          "file": "data/sources/imperialism/updates/20261202T114951Z/team-189-2.json.gz",
-          "sha256": "6453064a12e5eba0d8beb91347cacaf0e807ba3e2c9adc856fb6e3407ff34db6"
+          "file": "data/sources/imperialism/updates/20261203T155348Z/team-189-2.json.gz",
+          "sha256": "d6a0394ebce3ef96cc1a24b5cab566d23d19d68adfe1f4f2731c1072f59ca7b8"
         },
         {
           "url": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/teams/189/schedule?season=2026&seasontype=3",
-          "file": "data/sources/imperialism/updates/20261202T114951Z/team-189-3.json.gz",
-          "sha256": "f5652c633a4d69f14be7ac14172e9b123d2053fe46344c3a24dfc1a8cf4e2400"
+          "file": "data/sources/imperialism/updates/20261203T155348Z/team-189-3.json.gz",
+          "sha256": "cb8c210353f8797312b29d2f2d2e44c6b3e090a67157653d7d829c555d71d67c"
         },
         {
           "url": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/teams/193/schedule?season=2026&seasontype=2",
-          "file": "data/sources/imperialism/updates/20261202T114951Z/team-193-2.json.gz",
-          "sha256": "5a00613cd493e656023261784bbdd48a545d90a6e15de8df10c991c148a3811a"
+          "file": "data/sources/imperialism/updates/20261203T155348Z/team-193-2.json.gz",
+          "sha256": "541d710a19fce59c99c0579ab1de2e31a29ecda2cfccd3fbc4035699b47e84f7"
         },
         {
           "url": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/teams/193/schedule?season=2026&seasontype=3",
-          "file": "data/sources/imperialism/updates/20261202T114951Z/team-193-3.json.gz",
-          "sha256": "c41ea4f7cd1fe73e2535fadba87b181ebea7a42654c14da5c1d640552395ffa4"
+          "file": "data/sources/imperialism/updates/20261203T155348Z/team-193-3.json.gz",
+          "sha256": "ca4721f2776a73e73c78b6f55289b6fe3d525e76a222db2122d4380e40f84826"
         },
         {
           "url": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/teams/194/schedule?season=2026&seasontype=2",
-          "file": "data/sources/imperialism/updates/20261202T114951Z/team-194-2.json.gz",
-          "sha256": "c17b8f6777cb9dfe9d0151bfca3365e55e2f75a130071175c7edd1afce24cf8e"
+          "file": "data/sources/imperialism/updates/20261203T155348Z/team-194-2.json.gz",
+          "sha256": "ee470f915f6fb1c52d43ad7f981a6b60e70dcaf6c038f1526ed4ae3540e11101"
         },
         {
           "url": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/teams/194/schedule?season=2026&seasontype=3",
-          "file": "data/sources/imperialism/updates/20261202T114951Z/team-194-3.json.gz",
-          "sha256": "25b60169faf31656b08af08538cddd68d2f70b96b5bd81272b6e2f044cae4c4e"
+          "file": "data/sources/imperialism/updates/20261203T155348Z/team-194-3.json.gz",
+          "sha256": "6389c8477f707a77a09d7537d53b7ff2348f78b60259f4735498932c3ab85d72"
         },
         {
           "url": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/teams/195/schedule?season=2026&seasontype=2",
-          "file": "data/sources/imperialism/updates/20261202T114951Z/team-195-2.json.gz",
-          "sha256": "e500c4536446fc5237524b81dad5fe180a11489828160a5c1fc28d9e1549f0a7"
+          "file": "data/sources/imperialism/updates/20261203T155348Z/team-195-2.json.gz",
+          "sha256": "2886cb5dbe02a6142859b32d9d2565b56c37f926136cc96d3fb8179c99bba7c5"
         },
         {
           "url": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/teams/195/schedule?season=2026&seasontype=3",
-          "file": "data/sources/imperialism/updates/20261202T114951Z/team-195-3.json.gz",
-          "sha256": "3ed19e864027beb48d2fa8e8ea504f7d959ff462b14da77c156cfe31af57abe5"
+          "file": "data/sources/imperialism/updates/20261203T155348Z/team-195-3.json.gz",
+          "sha256": "e2872019388c2f1fa5255e65a32bae321f5b07318a73b1c4493cb7c6f99c5417"
         },
         {
           "url": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/teams/197/schedule?season=2026&seasontype=2",
-          "file": "data/sources/imperialism/updates/20261202T114951Z/team-197-2.json.gz",
-          "sha256": "1e2e57f9261b8a3b2ae8ce71bb539530dc5be4dfb5e6caa2080e8c0470d07655"
+          "file": "data/sources/imperialism/updates/20261203T155348Z/team-197-2.json.gz",
+          "sha256": "3c3747998ac8c7a6ead9d4822887958b37dc887f2990f2f06de2c4ba9099f843"
         },
         {
           "url": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/teams/197/schedule?season=2026&seasontype=3",
-          "file": "data/sources/imperialism/updates/20261202T114951Z/team-197-3.json.gz",
-          "sha256": "8151e1736f3b1cf49d3153aede8a932f4d43f876bae16f1056f1d557ea2b913c"
+          "file": "data/sources/imperialism/updates/20261203T155348Z/team-197-3.json.gz",
+          "sha256": "1d7ee4f6360c3b3ff0830645cfdcc82105f079fba2476b10e9adb1a5abe45ebc"
         },
         {
           "url": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/teams/201/schedule?season=2026&seasontype=2",
-          "file": "data/sources/imperialism/updates/20261202T114951Z/team-201-2.json.gz",
-          "sha256": "66db4ee0a98f889ce1fb86197b6f2f83daa0c90ce190a598b020d140f4bc8616"
+          "file": "data/sources/imperialism/updates/20261203T155348Z/team-201-2.json.gz",
+          "sha256": "10b144a29d9d2f9206b7ff66302cc9e3fc2d00a2cd8597ee354ac17a15318e1b"
         },
         {
           "url": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/teams/201/schedule?season=2026&seasontype=3",
-          "file": "data/sources/imperialism/updates/20261202T114951Z/team-201-3.json.gz",
-          "sha256": "20c916657e9a4fb3e6e7ac980e122ea05eb38f0674e0f3711a10b5705c64c514"
+          "file": "data/sources/imperialism/updates/20261203T155348Z/team-201-3.json.gz",
+          "sha256": "6808442cf57976a9880a1497b6cc588cadf38b63eb9daa0d3d26f41c8d0f08bb"
         },
         {
           "url": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/teams/202/schedule?season=2026&seasontype=2",
-          "file": "data/sources/imperialism/updates/20261202T114951Z/team-202-2.json.gz",
-          "sha256": "a36f743060486337972c1392a9f731ccc927e8c2aaed50fce5ded599550067f4"
+          "file": "data/sources/imperialism/updates/20261203T155348Z/team-202-2.json.gz",
+          "sha256": "f8906b96628ccc56389065ec98afa3650f9e0dbc5920ee69d49412f179146044"
         },
         {
           "url": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/teams/202/schedule?season=2026&seasontype=3",
-          "file": "data/sources/imperialism/updates/20261202T114951Z/team-202-3.json.gz",
-          "sha256": "7026209e7365ca0cbd8fbc19c441fb18745baba67742961ba31d7b74ec076846"
+          "file": "data/sources/imperialism/updates/20261203T155348Z/team-202-3.json.gz",
+          "sha256": "d4760a91b6535843d5e68508be1313880b0e6b152ead53a0c57c3146a6bd19c6"
         },
         {
           "url": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/teams/204/schedule?season=2026&seasontype=2",
-          "file": "data/sources/imperialism/updates/20261202T114951Z/team-204-2.json.gz",
-          "sha256": "c6736cc0410949c15b190214b4819a1e3f95647d73d17cfa3cb3fe9b7ed252d3"
+          "file": "data/sources/imperialism/updates/20261203T155348Z/team-204-2.json.gz",
+          "sha256": "864a2e857e7075c6b2f566c92616a4a2496665478cec81513bc222210aa92d17"
         },
         {
           "url": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/teams/204/schedule?season=2026&seasontype=3",
-          "file": "data/sources/imperialism/updates/20261202T114951Z/team-204-3.json.gz",
-          "sha256": "ba747b371309b00dd45a4a5f37588885145cd67300943454d12b2bafa2efe3f0"
+          "file": "data/sources/imperialism/updates/20261203T155348Z/team-204-3.json.gz",
+          "sha256": "4259f650079fbbb1f285e127892b970e7ffe5d60cf31f761bf22d87b2e575236"
         },
         {
           "url": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/teams/213/schedule?season=2026&seasontype=2",
-          "file": "data/sources/imperialism/updates/20261202T114951Z/team-213-2.json.gz",
-          "sha256": "138665d5b4c2f75a06c9862a4eef8a4ddd6506cadd9531e9938e91b0e9cc5c94"
+          "file": "data/sources/imperialism/updates/20261203T155348Z/team-213-2.json.gz",
+          "sha256": "037aeceeb6060be08cb8f5ef2a4823734af896158f738494efbd3f5a2e1c2833"
         },
         {
           "url": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/teams/213/schedule?season=2026&seasontype=3",
-          "file": "data/sources/imperialism/updates/20261202T114951Z/team-213-3.json.gz",
-          "sha256": "9ae23fac65d4d8302264888ca804878a429ed5db03f9e4da0af967a0f58b226c"
+          "file": "data/sources/imperialism/updates/20261203T155348Z/team-213-3.json.gz",
+          "sha256": "8d37d998a5a02b0aaf5f60c180a49b38ec5d0f1043a6e8ce00d7672ab648133b"
         },
         {
           "url": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/teams/218/schedule?season=2026&seasontype=2",
-          "file": "data/sources/imperialism/updates/20261202T114951Z/team-218-2.json.gz",
-          "sha256": "d4a54973a7d74378f6765cc3e73f47d09b863f78aa187bff00205858cac23658"
+          "file": "data/sources/imperialism/updates/20261203T155348Z/team-218-2.json.gz",
+          "sha256": "7e6268d9019951ea648b1c5978e88c658517a40bfed184cf0116812e88a2eef6"
         },
         {
           "url": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/teams/218/schedule?season=2026&seasontype=3",
-          "file": "data/sources/imperialism/updates/20261202T114951Z/team-218-3.json.gz",
-          "sha256": "2c5a18e7edc317df201d0df63da759ae8a910ef96cc3c8e8271d1cb11efd5237"
+          "file": "data/sources/imperialism/updates/20261203T155348Z/team-218-3.json.gz",
+          "sha256": "2da7148cf38b4fdce468fba858cbd917182680f584c27eedaf9748709d55d673"
         },
         {
           "url": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/teams/221/schedule?season=2026&seasontype=2",
-          "file": "data/sources/imperialism/updates/20261202T114951Z/team-221-2.json.gz",
-          "sha256": "0681bc7e5a349c17056e4592659ea9d224918662f76feca943b366f46330f03a"
+          "file": "data/sources/imperialism/updates/20261203T155348Z/team-221-2.json.gz",
+          "sha256": "49edeac43a58d7cda0a1997ae8f9fca3d9791fb027c0443c0b4c21bcdf67b8ed"
         },
         {
           "url": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/teams/221/schedule?season=2026&seasontype=3",
-          "file": "data/sources/imperialism/updates/20261202T114951Z/team-221-3.json.gz",
-          "sha256": "59dfa62ee339f8776fa2a328b0153a192bd76a8b7bc6950e223a3f1170c215b5"
+          "file": "data/sources/imperialism/updates/20261203T155348Z/team-221-3.json.gz",
+          "sha256": "ad8b634cef1482f1072f12b8bbe5246678b2b720ef0cd6c74c803c5c04d28132"
         },
         {
           "url": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/teams/228/schedule?season=2026&seasontype=2",
-          "file": "data/sources/imperialism/updates/20261202T114951Z/team-228-2.json.gz",
-          "sha256": "6623e6ab3100a9e6d464f7917096b90b2d27ca7a60c12fd0fdb9400926aeeb44"
+          "file": "data/sources/imperialism/updates/20261203T155348Z/team-228-2.json.gz",
+          "sha256": "765b701dc4413710ec6be8cad205af61329df70d53b712b2735aa69524541d9b"
         },
         {
           "url": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/teams/228/schedule?season=2026&seasontype=3",
-          "file": "data/sources/imperialism/updates/20261202T114951Z/team-228-3.json.gz",
-          "sha256": "77c4f8fcfda76c7d45a095102c699c9d83196a46d001c5098f91a3592ed00dee"
+          "file": "data/sources/imperialism/updates/20261203T155348Z/team-228-3.json.gz",
+          "sha256": "8fb6af3ab99531906f9130507e5ed04574ecbe3841dab85616e819c8d93be2a0"
         },
         {
           "url": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/teams/235/schedule?season=2026&seasontype=2",
-          "file": "data/sources/imperialism/updates/20261202T114951Z/team-235-2.json.gz",
-          "sha256": "ea63d18c539c5f533f5025f54a0d84c5830e7bc50e86ef45e24c7edcb1c1f6e6"
+          "file": "data/sources/imperialism/updates/20261203T155348Z/team-235-2.json.gz",
+          "sha256": "20640f34eb6d36564f30d682ed587031edd0f8ac1855502d2ced72f25ce8057e"
         },
         {
           "url": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/teams/235/schedule?season=2026&seasontype=3",
-          "file": "data/sources/imperialism/updates/20261202T114951Z/team-235-3.json.gz",
-          "sha256": "c82a4e50e031cfae0279892bc3025bfb948c38e96641d3c1f4f5c6479ddc187d"
+          "file": "data/sources/imperialism/updates/20261203T155348Z/team-235-3.json.gz",
+          "sha256": "718b9d0bfbb4fac149d8bdee749f22e98c9ff7d51ae4a90c5e088e0a0550478f"
         },
         {
           "url": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/teams/238/schedule?season=2026&seasontype=2",
-          "file": "data/sources/imperialism/updates/20261202T114951Z/team-238-2.json.gz",
-          "sha256": "85316f3d112e6024b61ad4788a52c5cccdd03b28b0eec2f81a26a27d15f3d767"
+          "file": "data/sources/imperialism/updates/20261203T155348Z/team-238-2.json.gz",
+          "sha256": "23f02531da7412065b37115b0117c27c31244087ed82883498721d0d5e1a110b"
         },
         {
           "url": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/teams/238/schedule?season=2026&seasontype=3",
-          "file": "data/sources/imperialism/updates/20261202T114951Z/team-238-3.json.gz",
-          "sha256": "a6257baa17a66fd94f0d78dc582f17669c58efaef7998adc66601af23dc29a6b"
+          "file": "data/sources/imperialism/updates/20261203T155348Z/team-238-3.json.gz",
+          "sha256": "b3d408eed999c227307330614ab3578652079e332adc6d23ae49c1409123c160"
         },
         {
           "url": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/teams/239/schedule?season=2026&seasontype=2",
-          "file": "data/sources/imperialism/updates/20261202T114951Z/team-239-2.json.gz",
-          "sha256": "ce9a10b24bd1b7cd86274d270ab7e7e75a9fef8aeadb8c9b71b7d670d8cf2792"
+          "file": "data/sources/imperialism/updates/20261203T155348Z/team-239-2.json.gz",
+          "sha256": "6c1890a016b63fb399e8ad5ea638d7430647e3baa28991868ab18a3f1fb46cc3"
         },
         {
           "url": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/teams/239/schedule?season=2026&seasontype=3",
-          "file": "data/sources/imperialism/updates/20261202T114951Z/team-239-3.json.gz",
-          "sha256": "a21d5ff2e958ee8a1ba70b481e22a0ab198a574002a163982ee1a91b983d812c"
+          "file": "data/sources/imperialism/updates/20261203T155348Z/team-239-3.json.gz",
+          "sha256": "65a3ec985fc2d9ac706f6582712be1c5dc63fa4b93f2054123c6bc9461e8ef9c"
         },
         {
           "url": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/teams/242/schedule?season=2026&seasontype=2",
-          "file": "data/sources/imperialism/updates/20261202T114951Z/team-242-2.json.gz",
-          "sha256": "b309856b884e0351692b1376c3e1721755ddbdd8c00d0557ba6fe6257665be6b"
+          "file": "data/sources/imperialism/updates/20261203T155348Z/team-242-2.json.gz",
+          "sha256": "dd205ada31be282fb9894af78aeeecb3fc34bdbebac9e6a95d5201b21d9728cf"
         },
         {
           "url": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/teams/242/schedule?season=2026&seasontype=3",
-          "file": "data/sources/imperialism/updates/20261202T114951Z/team-242-3.json.gz",
-          "sha256": "ec1e0856d673ba71eef88fc2f4689f6d09831ee1f5c279b6cd611ba34cb5435a"
+          "file": "data/sources/imperialism/updates/20261203T155348Z/team-242-3.json.gz",
+          "sha256": "d600673a4ffd1fcc412704a1e1c75a0fa2cb6cc50655b6631ccfbb6edde47956"
         },
         {
           "url": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/teams/245/schedule?season=2026&seasontype=2",
-          "file": "data/sources/imperialism/updates/20261202T114951Z/team-245-2.json.gz",
-          "sha256": "06cbe4377fdc7d742c76278b26686c0f706376d4cba319b01f51758f6ec05fdf"
+          "file": "data/sources/imperialism/updates/20261203T155348Z/team-245-2.json.gz",
+          "sha256": "d2e49b7b5c3731c272105edd1cf91bd5c157c8f8d11bc483f1e6cddfb5fff6fb"
         },
         {
           "url": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/teams/245/schedule?season=2026&seasontype=3",
-          "file": "data/sources/imperialism/updates/20261202T114951Z/team-245-3.json.gz",
-          "sha256": "a9c0659559cb2aa7530440119553cfe9e767af90d0596293112ddca626212021"
+          "file": "data/sources/imperialism/updates/20261203T155348Z/team-245-3.json.gz",
+          "sha256": "ca04bd8b2438bc5d96d6d1abec93e81935c9059b1e34405829331f95c6070708"
         },
         {
           "url": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/teams/248/schedule?season=2026&seasontype=2",
-          "file": "data/sources/imperialism/updates/20261202T114951Z/team-248-2.json.gz",
-          "sha256": "1d1f63c3e5cf72bd6f5b9bafe2b1d676872c3c29a773cbc905cb684c6d6beb38"
+          "file": "data/sources/imperialism/updates/20261203T155348Z/team-248-2.json.gz",
+          "sha256": "6cb8a6933e21144f96b444ed791f4ec48240be6b7161c7c2781e035265521163"
         },
         {
           "url": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/teams/248/schedule?season=2026&seasontype=3",
-          "file": "data/sources/imperialism/updates/20261202T114951Z/team-248-3.json.gz",
-          "sha256": "3d4f7633dcaf63e3e33dcc04e56bded0165a3c55d14a9668accbdf30951572d2"
+          "file": "data/sources/imperialism/updates/20261203T155348Z/team-248-3.json.gz",
+          "sha256": "e6d5862ec16a52d4154ffe2891903bf9545953d266067b7a7ede0e8138a68cde"
         },
         {
           "url": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/teams/249/schedule?season=2026&seasontype=2",
-          "file": "data/sources/imperialism/updates/20261202T114951Z/team-249-2.json.gz",
-          "sha256": "72cf98951dd0806c9dad59a0cd1472259d3cf9ed90cfd1618612ae4f42ca1102"
+          "file": "data/sources/imperialism/updates/20261203T155348Z/team-249-2.json.gz",
+          "sha256": "6108bbee306312230f4e200f55e807150d006ed049cb9f1018c63ff45f11ec2e"
         },
         {
           "url": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/teams/249/schedule?season=2026&seasontype=3",
-          "file": "data/sources/imperialism/updates/20261202T114951Z/team-249-3.json.gz",
-          "sha256": "f38a26c37fc797ca09eeef4bee7809b9e04cf4cb7f08f99477784ed092b7d8ff"
+          "file": "data/sources/imperialism/updates/20261203T155348Z/team-249-3.json.gz",
+          "sha256": "b444f3b76a3ae6f7c8e618a37bec9828bc90f2f29aa6bc6b4bade5125258e282"
         },
         {
           "url": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/teams/251/schedule?season=2026&seasontype=2",
-          "file": "data/sources/imperialism/updates/20261202T114951Z/team-251-2.json.gz",
-          "sha256": "56d675483065407b2b45a47e9b39afd1a8660e427178756817e2c804a22b32df"
+          "file": "data/sources/imperialism/updates/20261203T155348Z/team-251-2.json.gz",
+          "sha256": "7c0e77a8b1e3ada7e4ae1812527d408dc94fed50865d57962daec0f04a083067"
         },
         {
           "url": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/teams/251/schedule?season=2026&seasontype=3",
-          "file": "data/sources/imperialism/updates/20261202T114951Z/team-251-3.json.gz",
-          "sha256": "6fd073d8d324b37fafd6b0e06e74d3bb81fc3525ddfae5111f11b98a3b507059"
+          "file": "data/sources/imperialism/updates/20261203T155348Z/team-251-3.json.gz",
+          "sha256": "2d0fb671129b6b470637b35e8454488a7b0e82e0730d9b26152c45185a963f33"
         },
         {
           "url": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/teams/252/schedule?season=2026&seasontype=2",
-          "file": "data/sources/imperialism/updates/20261202T114951Z/team-252-2.json.gz",
-          "sha256": "1503dcb0886f5f97431174baeca22be71c5428f96cc3e3acd88d0780041794ac"
+          "file": "data/sources/imperialism/updates/20261203T155348Z/team-252-2.json.gz",
+          "sha256": "554bf408db3bab92d1356cb8843017ae7ee954e38ae82c19cf182e3965a42f20"
         },
         {
           "url": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/teams/252/schedule?season=2026&seasontype=3",
-          "file": "data/sources/imperialism/updates/20261202T114951Z/team-252-3.json.gz",
-          "sha256": "f2c0251cc71f55b27e5196d5fb5f10906d1fe8e9a51934a19f35bd0292834f42"
+          "file": "data/sources/imperialism/updates/20261203T155348Z/team-252-3.json.gz",
+          "sha256": "5854c6dfbe20040ddc08e1ade152d2d62901abba109a6358bfb674ea77be8ddb"
         },
         {
           "url": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/teams/254/schedule?season=2026&seasontype=2",
-          "file": "data/sources/imperialism/updates/20261202T114951Z/team-254-2.json.gz",
-          "sha256": "3d26093103147789d9024e1cba953b88b5ab2ae0d59df5f2d9504cc6dca8096a"
+          "file": "data/sources/imperialism/updates/20261203T155348Z/team-254-2.json.gz",
+          "sha256": "4da74f6b447340accd7b48c6c295ac8e2605d0e801db785ea491880af2a74485"
         },
         {
           "url": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/teams/254/schedule?season=2026&seasontype=3",
-          "file": "data/sources/imperialism/updates/20261202T114951Z/team-254-3.json.gz",
-          "sha256": "280fd13e176eef914052fdd2ee0e0162dfe80044faea8c56f39e09a5beb8cf10"
+          "file": "data/sources/imperialism/updates/20261203T155348Z/team-254-3.json.gz",
+          "sha256": "efa95561398792067c16d548522ed37221b58e28adee1178e2751fc4ef86b0b3"
         },
         {
           "url": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/teams/256/schedule?season=2026&seasontype=2",
-          "file": "data/sources/imperialism/updates/20261202T114951Z/team-256-2.json.gz",
-          "sha256": "e16e98fb4545dd8217ed1a95de3601322c7f8e25b64b52ef3ee96c71716988e4"
+          "file": "data/sources/imperialism/updates/20261203T155348Z/team-256-2.json.gz",
+          "sha256": "83efef018f8bd9b285f76fec1d16682ea531545c5164192d1bf7a928ad8aa791"
         },
         {
           "url": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/teams/256/schedule?season=2026&seasontype=3",
-          "file": "data/sources/imperialism/updates/20261202T114951Z/team-256-3.json.gz",
-          "sha256": "593a7d4da703ad1b64a577bf3df2fd3b9e18dc45c52a14586820c93d5658b9e9"
+          "file": "data/sources/imperialism/updates/20261203T155348Z/team-256-3.json.gz",
+          "sha256": "997a194f7db17e999d741f54a2c2fb1d5cda09007e8b777629212493a672370d"
         },
         {
           "url": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/teams/258/schedule?season=2026&seasontype=2",
-          "file": "data/sources/imperialism/updates/20261202T114951Z/team-258-2.json.gz",
-          "sha256": "b0ffd3c099d8cd27154072640735d1708c575539e4c1ae25ce80e1e6be0035b0"
+          "file": "data/sources/imperialism/updates/20261203T155348Z/team-258-2.json.gz",
+          "sha256": "d168dcc05d05f1467f6a0d7960312d3b4f6ec3bdc07f452c424eb2c7cee41d85"
         },
         {
           "url": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/teams/258/schedule?season=2026&seasontype=3",
-          "file": "data/sources/imperialism/updates/20261202T114951Z/team-258-3.json.gz",
-          "sha256": "f581fb6fe3eee11b8fa5d2d81e9844c8df1c813690295e44013ea8c596721b2b"
+          "file": "data/sources/imperialism/updates/20261203T155348Z/team-258-3.json.gz",
+          "sha256": "ec048e5b3bb1a8b3a5c2978568ec9639a7d30f95de0105065d4313331346c7c6"
         },
         {
           "url": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/teams/259/schedule?season=2026&seasontype=2",
-          "file": "data/sources/imperialism/updates/20261202T114951Z/team-259-2.json.gz",
-          "sha256": "6a831a720737c4eba2bb2effff506da8ea1d2d251dbfbb53c54fb9cb4e90ca17"
+          "file": "data/sources/imperialism/updates/20261203T155348Z/team-259-2.json.gz",
+          "sha256": "2217a65788056ca1c332c0aafbaae694ee53d7f3ddbdd0b48ec417b2e394419f"
         },
         {
           "url": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/teams/259/schedule?season=2026&seasontype=3",
-          "file": "data/sources/imperialism/updates/20261202T114951Z/team-259-3.json.gz",
-          "sha256": "684c4c74a48946225de3e4749d1be6c2579296d055a8c20937e308f8920ba6b8"
+          "file": "data/sources/imperialism/updates/20261203T155348Z/team-259-3.json.gz",
+          "sha256": "a95fb7d29f826b9f5c3864a7f70304bc633aefb0d69702733b9da80e61d13252"
         },
         {
           "url": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/teams/264/schedule?season=2026&seasontype=2",
-          "file": "data/sources/imperialism/updates/20261202T114951Z/team-264-2.json.gz",
-          "sha256": "43c85d4fd61e2ff92ae8d0b9ac1b98328ecb4df6522f32e92ff8c219cc298f48"
+          "file": "data/sources/imperialism/updates/20261203T155348Z/team-264-2.json.gz",
+          "sha256": "8e332bd2aca94f0f29acee9823174f8fd136b69cef5b325aa30d852d55d9896a"
         },
         {
           "url": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/teams/264/schedule?season=2026&seasontype=3",
-          "file": "data/sources/imperialism/updates/20261202T114951Z/team-264-3.json.gz",
-          "sha256": "769e9d3211825808082474fc7df61db951de22cfa79bf9c540e57c0a0ca8dd81"
+          "file": "data/sources/imperialism/updates/20261203T155348Z/team-264-3.json.gz",
+          "sha256": "527ea1a5eb3bd802c52fb22e6734cd7acd15a71cb2b3f37c431bc08ddfc90c33"
         },
         {
           "url": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/teams/265/schedule?season=2026&seasontype=2",
-          "file": "data/sources/imperialism/updates/20261202T114951Z/team-265-2.json.gz",
-          "sha256": "1b19add1440aeb4b9a63bc2a7647c0b4e4320e098c02e5ab2bc17faaca43da72"
+          "file": "data/sources/imperialism/updates/20261203T155348Z/team-265-2.json.gz",
+          "sha256": "cbfe4bada24d13aaffeca31479ff3663a6c35518bce5c4ad1c963a99ee2763f3"
         },
         {
           "url": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/teams/265/schedule?season=2026&seasontype=3",
-          "file": "data/sources/imperialism/updates/20261202T114951Z/team-265-3.json.gz",
-          "sha256": "21285dc093d3230d65e61e1739a89e4b38efcc3df4f6792c3c8062c970871348"
+          "file": "data/sources/imperialism/updates/20261203T155348Z/team-265-3.json.gz",
+          "sha256": "d4dcfefc6c05507952f627d377e414992379f0d12075c52c6bcd315ca9630f62"
         },
         {
           "url": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/teams/275/schedule?season=2026&seasontype=2",
-          "file": "data/sources/imperialism/updates/20261202T114951Z/team-275-2.json.gz",
-          "sha256": "68d48c0c715f62152d90d906a185dba4edf779ef6c2242c3932b6c6ad48d65d1"
+          "file": "data/sources/imperialism/updates/20261203T155348Z/team-275-2.json.gz",
+          "sha256": "74cc13b047239c6a16f1e3f538c9e39372984307a01962608f86b9850c98b149"
         },
         {
           "url": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/teams/275/schedule?season=2026&seasontype=3",
-          "file": "data/sources/imperialism/updates/20261202T114951Z/team-275-3.json.gz",
-          "sha256": "e0538184be53df3c76b9a44d8cd14a22e0ddf4d3fa4af46057661b82252fef1f"
+          "file": "data/sources/imperialism/updates/20261203T155348Z/team-275-3.json.gz",
+          "sha256": "d14868d7081bc0cdca360cfa6cf0fd128b29b0a547a0f413980daa8354b742ea"
         },
         {
           "url": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/teams/276/schedule?season=2026&seasontype=2",
-          "file": "data/sources/imperialism/updates/20261202T114951Z/team-276-2.json.gz",
-          "sha256": "74369017cd06ac1e88cf496a65c62263c53c4a2601201eba1b746651de97c8c3"
+          "file": "data/sources/imperialism/updates/20261203T155348Z/team-276-2.json.gz",
+          "sha256": "c2a0a04b371e06373bf50b6538789551667c8f87cd96b397701f9b00c0a248c3"
         },
         {
           "url": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/teams/276/schedule?season=2026&seasontype=3",
-          "file": "data/sources/imperialism/updates/20261202T114951Z/team-276-3.json.gz",
-          "sha256": "51ce45c40cb0f63d02dcba4743769f90033bf7550ec5c3d4f0ee2abc9796c3ea"
+          "file": "data/sources/imperialism/updates/20261203T155348Z/team-276-3.json.gz",
+          "sha256": "fd7eb2fdbb304da1f9e83708d4877f7a703862111558318ad3b81a3854b4069a"
         },
         {
           "url": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/teams/277/schedule?season=2026&seasontype=2",
-          "file": "data/sources/imperialism/updates/20261202T114951Z/team-277-2.json.gz",
-          "sha256": "fdfdea5a0779713686bf5290aa88c2bc0227cbbc44ded91414a92d55344426ff"
+          "file": "data/sources/imperialism/updates/20261203T155348Z/team-277-2.json.gz",
+          "sha256": "5197cdeb9e6983657f84a555afe58199ad0fdb5a0d7a4d99223dcb64951be1eb"
         },
         {
           "url": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/teams/277/schedule?season=2026&seasontype=3",
-          "file": "data/sources/imperialism/updates/20261202T114951Z/team-277-3.json.gz",
-          "sha256": "fa39338fbe5e2acf37153d7d2bf758520f7816596fb7c7f08c52b1e43605205d"
+          "file": "data/sources/imperialism/updates/20261203T155348Z/team-277-3.json.gz",
+          "sha256": "74db95393444e1c961a972b495c44647596a42429bcd06bc7e6fe89db9e24f4d"
         },
         {
           "url": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/teams/278/schedule?season=2026&seasontype=2",
-          "file": "data/sources/imperialism/updates/20261202T114951Z/team-278-2.json.gz",
-          "sha256": "a71a4090d79238e1bc17684a28e0626a93733a7a46f3beead5fb9e6b74b38c3f"
+          "file": "data/sources/imperialism/updates/20261203T155348Z/team-278-2.json.gz",
+          "sha256": "aa7600dedfe9caaffeb10ff36ea114ad9a563b748dbdd498dd3dcf008ca22299"
         },
         {
           "url": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/teams/278/schedule?season=2026&seasontype=3",
-          "file": "data/sources/imperialism/updates/20261202T114951Z/team-278-3.json.gz",
-          "sha256": "ce7e28526488bcca0611077fec19d33c2066a498a9be2d255ef9eae57c94b7ec"
+          "file": "data/sources/imperialism/updates/20261203T155348Z/team-278-3.json.gz",
+          "sha256": "fdbe7cc5a217ff258929b282b4605604b73710058570dc776217640fa7872bb4"
         },
         {
           "url": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/teams/290/schedule?season=2026&seasontype=2",
-          "file": "data/sources/imperialism/updates/20261202T114951Z/team-290-2.json.gz",
-          "sha256": "fbc4f950f6dee43ed532e75f435f939ff90ff82057114e13211ee150ea00619c"
+          "file": "data/sources/imperialism/updates/20261203T155348Z/team-290-2.json.gz",
+          "sha256": "16cf7db6914de9aec0f8e9454adc039bfd4fc018e88346d6ed5f5630a53bfe5f"
         },
         {
           "url": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/teams/290/schedule?season=2026&seasontype=3",
-          "file": "data/sources/imperialism/updates/20261202T114951Z/team-290-3.json.gz",
-          "sha256": "25c317c468f05ef52d52728683384f5053d7a19c787382553da9dcf913a65ca2"
+          "file": "data/sources/imperialism/updates/20261203T155348Z/team-290-3.json.gz",
+          "sha256": "90428ca4cefe973c760013ba9bf0758f85cbf84456a96eed9c3a564a344b1eb9"
         },
         {
           "url": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/teams/295/schedule?season=2026&seasontype=2",
-          "file": "data/sources/imperialism/updates/20261202T114951Z/team-295-2.json.gz",
-          "sha256": "df5d02787b283f4bf77d04e92a94b37321c2bb6330b5456643edc660ebef8fc6"
+          "file": "data/sources/imperialism/updates/20261203T155348Z/team-295-2.json.gz",
+          "sha256": "72b7075583f1ce5452f71dab6d5c65dfa5bf0c13c9a259ec9e52d62d1e04a19a"
         },
         {
           "url": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/teams/295/schedule?season=2026&seasontype=3",
-          "file": "data/sources/imperialism/updates/20261202T114951Z/team-295-3.json.gz",
-          "sha256": "f9d43fa76bac8f3d01f5765eef81dac4cd7cf3fbed29c253c2c3b72913a90ab0"
+          "file": "data/sources/imperialism/updates/20261203T155348Z/team-295-3.json.gz",
+          "sha256": "2ab48599cdc8d4e474b22bb4c3090cfc62145251b9492ce588d56e7f1c920573"
         },
         {
           "url": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/teams/309/schedule?season=2026&seasontype=2",
-          "file": "data/sources/imperialism/updates/20261202T114951Z/team-309-2.json.gz",
-          "sha256": "eab927dd3549667c2b0c2ed5f243e494da1184ae49962772c2b5be4aa9a9d948"
+          "file": "data/sources/imperialism/updates/20261203T155348Z/team-309-2.json.gz",
+          "sha256": "9f066c389b97f83e9534c61092ebfb4b1cf11433364d8a3dc781a72a716e8edf"
         },
         {
           "url": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/teams/309/schedule?season=2026&seasontype=3",
-          "file": "data/sources/imperialism/updates/20261202T114951Z/team-309-3.json.gz",
-          "sha256": "8ffb87f894de4fb694f21b1a74d7176abd4c40bae8daef4506a9ec4513911135"
+          "file": "data/sources/imperialism/updates/20261203T155348Z/team-309-3.json.gz",
+          "sha256": "e27de62c1b3eaadbf8e06c277103ea36453f9e9a66ddb51f5e22f85a057fe7c0"
         },
         {
           "url": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/teams/324/schedule?season=2026&seasontype=2",
-          "file": "data/sources/imperialism/updates/20261202T114951Z/team-324-2.json.gz",
-          "sha256": "6a2fe6314340e48605d70ea7245465bba0aeb0e405c1a4e30fe82508bb656aab"
+          "file": "data/sources/imperialism/updates/20261203T155348Z/team-324-2.json.gz",
+          "sha256": "0de33af51ac24e061529f09aa5a4303970682ccf83e314ad8529150b9c938182"
         },
         {
           "url": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/teams/324/schedule?season=2026&seasontype=3",
-          "file": "data/sources/imperialism/updates/20261202T114951Z/team-324-3.json.gz",
-          "sha256": "1a140196803f4b2d91f85e7ec37d749c6e3bc0cbd19d4548ea15f61abf6d4b69"
+          "file": "data/sources/imperialism/updates/20261203T155348Z/team-324-3.json.gz",
+          "sha256": "745dd787d506ffa87de22e5534991c1e2dda07efa568cbfac9f54ad93e70440e"
         },
         {
           "url": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/teams/326/schedule?season=2026&seasontype=2",
-          "file": "data/sources/imperialism/updates/20261202T114951Z/team-326-2.json.gz",
-          "sha256": "16ce12a6714ad54cf0f5fcbd52b50e0cf75954270b93d6676333bbe28860d684"
+          "file": "data/sources/imperialism/updates/20261203T155348Z/team-326-2.json.gz",
+          "sha256": "ec669ab4fbb677e06554962cb820e2c94c913208cd8a95407beadf987f1aea56"
         },
         {
           "url": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/teams/326/schedule?season=2026&seasontype=3",
-          "file": "data/sources/imperialism/updates/20261202T114951Z/team-326-3.json.gz",
-          "sha256": "f8cbbfaa3abaf6b4bb746ed95abc3cba69fb4ab3d16db8467fbcec90cc19b0bd"
+          "file": "data/sources/imperialism/updates/20261203T155348Z/team-326-3.json.gz",
+          "sha256": "325cc52513df9ef9abdabfe4fc3a4f13c580a81aa0b839a27c70e00b65320d10"
         },
         {
           "url": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/teams/328/schedule?season=2026&seasontype=2",
-          "file": "data/sources/imperialism/updates/20261202T114951Z/team-328-2.json.gz",
-          "sha256": "154fcc8661131d58438ec6648fd1b37cf10a5de3f8ce5df0125a02f13156756a"
+          "file": "data/sources/imperialism/updates/20261203T155348Z/team-328-2.json.gz",
+          "sha256": "1605efb085fb695c4be21101b142a83226530d406314c81d56bc48824975818a"
         },
         {
           "url": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/teams/328/schedule?season=2026&seasontype=3",
-          "file": "data/sources/imperialism/updates/20261202T114951Z/team-328-3.json.gz",
-          "sha256": "9bf18d7b07f297f5208e24ca01c999de9313f41b79251233824c3c212e1913e8"
+          "file": "data/sources/imperialism/updates/20261203T155348Z/team-328-3.json.gz",
+          "sha256": "9ad4aa6f77b8cc20d76c8b326a3d90b4cca3103d89bd0abc30a8f0353f634f47"
         },
         {
           "url": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/teams/333/schedule?season=2026&seasontype=2",
-          "file": "data/sources/imperialism/updates/20261202T114951Z/team-333-2.json.gz",
-          "sha256": "0b3296b08a8d3556686742823ee5c956f9725fdeb77c01d6fa18b1e57f7c54ff"
+          "file": "data/sources/imperialism/updates/20261203T155348Z/team-333-2.json.gz",
+          "sha256": "798ec00a86304bcb4ad90f662ad29cfead8afab77f1cd221e3e0d8297358cc99"
         },
         {
           "url": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/teams/333/schedule?season=2026&seasontype=3",
-          "file": "data/sources/imperialism/updates/20261202T114951Z/team-333-3.json.gz",
-          "sha256": "d16264130f286744dbd2223467df0d0150cf17f18581a5408fde981203360771"
+          "file": "data/sources/imperialism/updates/20261203T155348Z/team-333-3.json.gz",
+          "sha256": "093c1494c2a07b0d44e3b5ee2276b294bb97a8214094265c5c0d0edfec95ad0a"
         },
         {
           "url": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/teams/338/schedule?season=2026&seasontype=2",
-          "file": "data/sources/imperialism/updates/20261202T114951Z/team-338-2.json.gz",
-          "sha256": "ef5b66e2c55ae80f8a6c4ce6874153911d358587595e76a5c96ca070a72babd6"
+          "file": "data/sources/imperialism/updates/20261203T155348Z/team-338-2.json.gz",
+          "sha256": "34fc32261f4f4f7196c37a24f4a1f61e09028492fc3194ec945d3a70ce92f83e"
         },
         {
           "url": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/teams/338/schedule?season=2026&seasontype=3",
-          "file": "data/sources/imperialism/updates/20261202T114951Z/team-338-3.json.gz",
-          "sha256": "baff21c14c1d8c7d213cfd5256c234d5034ce64af050036923e069794545a289"
+          "file": "data/sources/imperialism/updates/20261203T155348Z/team-338-3.json.gz",
+          "sha256": "d5a183c025b7af5d3884f203d556967754829e1e0faabf5543bed05344e49903"
         },
         {
           "url": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/teams/344/schedule?season=2026&seasontype=2",
-          "file": "data/sources/imperialism/updates/20261202T114951Z/team-344-2.json.gz",
-          "sha256": "f991371ee39669a24d37df21979bc8d031514c1941e84c1d5bc32327d0e315a0"
+          "file": "data/sources/imperialism/updates/20261203T155348Z/team-344-2.json.gz",
+          "sha256": "4acfbdd2a5c7317506f34d9ab5c8baab17a573dba88dd1d9ab0b3e8ee65d1d7a"
         },
         {
           "url": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/teams/344/schedule?season=2026&seasontype=3",
-          "file": "data/sources/imperialism/updates/20261202T114951Z/team-344-3.json.gz",
-          "sha256": "f8db46256629375fbda3f8914e98741e6dcc9089e14b4f857b834c0e4c266158"
+          "file": "data/sources/imperialism/updates/20261203T155348Z/team-344-3.json.gz",
+          "sha256": "1cfcba2a89d65b0fe516ed67b6bc6953f1b3b08451a744608c910cddf2778c9f"
         },
         {
           "url": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/teams/349/schedule?season=2026&seasontype=2",
-          "file": "data/sources/imperialism/updates/20261202T114951Z/team-349-2.json.gz",
-          "sha256": "1d28f9664450f2d7d9e5cd45297038c6438377ca5f8bfe636f45f5ed9fc535f6"
+          "file": "data/sources/imperialism/updates/20261203T155348Z/team-349-2.json.gz",
+          "sha256": "912c87f536d57b6638558a972a2b9b019c75407357e5eaecb538e1d1f0fd91e7"
         },
         {
           "url": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/teams/349/schedule?season=2026&seasontype=3",
-          "file": "data/sources/imperialism/updates/20261202T114951Z/team-349-3.json.gz",
-          "sha256": "f0b8458f6c2aacd5a0f1031e07571be416a22eede61fe8774c87708a9d82a34f"
+          "file": "data/sources/imperialism/updates/20261203T155348Z/team-349-3.json.gz",
+          "sha256": "e7d4a06c60e69e4227abbee2cdde082d1cc676e18b19c8c285a88f7e1050bb78"
         },
         {
           "url": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/teams/356/schedule?season=2026&seasontype=2",
-          "file": "data/sources/imperialism/updates/20261202T114951Z/team-356-2.json.gz",
-          "sha256": "790cbb3a59b9a3148f040b979d0250c1a26e1ca4eb4e84f3a0472e110b03cb4d"
+          "file": "data/sources/imperialism/updates/20261203T155348Z/team-356-2.json.gz",
+          "sha256": "6857e3e5858a2f4db3ad53edcbe0fe4efcbcdecbf22a3b09098587b48d97e5f3"
         },
         {
           "url": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/teams/356/schedule?season=2026&seasontype=3",
-          "file": "data/sources/imperialism/updates/20261202T114951Z/team-356-3.json.gz",
-          "sha256": "5033ff08151edb979d7deb8856bdf2508b62d9248f2cff637ca243fb33aa8516"
+          "file": "data/sources/imperialism/updates/20261203T155348Z/team-356-3.json.gz",
+          "sha256": "790b3dbc308f086db7e46c0d621afc8de30e675da56706d171886ee3fca61706"
         },
         {
           "url": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/teams/2005/schedule?season=2026&seasontype=2",
-          "file": "data/sources/imperialism/updates/20261202T114951Z/team-2005-2.json.gz",
-          "sha256": "b5c7990dcdac611f063656166cde505b7366e7003729a585c19d59b390001f80"
+          "file": "data/sources/imperialism/updates/20261203T155348Z/team-2005-2.json.gz",
+          "sha256": "584424ae3c4b5a26cf2d30dc14d638a0110d80a3fec1778d904f1b0441ecc479"
         },
         {
           "url": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/teams/2005/schedule?season=2026&seasontype=3",
-          "file": "data/sources/imperialism/updates/20261202T114951Z/team-2005-3.json.gz",
-          "sha256": "f337b9daed0477446974d01bff24b9fd6c5155de85dfd07d27170b8562ef249a"
+          "file": "data/sources/imperialism/updates/20261203T155348Z/team-2005-3.json.gz",
+          "sha256": "5fbe16cccb2f1033252923a374a4226720e821683625d3d0b025ea14766d7eaa"
         },
         {
           "url": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/teams/2006/schedule?season=2026&seasontype=2",
-          "file": "data/sources/imperialism/updates/20261202T114951Z/team-2006-2.json.gz",
-          "sha256": "31e20508cfef535f1d69dc05dba79bd1decf07995b3b5c991c5f0816f5d9ab84"
+          "file": "data/sources/imperialism/updates/20261203T155348Z/team-2006-2.json.gz",
+          "sha256": "f72afd1dfcd9a39607291f5f1f3c67e4b99174181e256c3aeb260d7313270863"
         },
         {
           "url": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/teams/2006/schedule?season=2026&seasontype=3",
-          "file": "data/sources/imperialism/updates/20261202T114951Z/team-2006-3.json.gz",
-          "sha256": "943877570a7ce694b98310bfd8ce03da1a96d193128e29e09f7495dcc8a1b062"
+          "file": "data/sources/imperialism/updates/20261203T155348Z/team-2006-3.json.gz",
+          "sha256": "9ad5bc47c4d091159468b05823a43983d8550a640471f66a42782094d6e242f9"
         },
         {
           "url": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/teams/2026/schedule?season=2026&seasontype=2",
-          "file": "data/sources/imperialism/updates/20261202T114951Z/team-2026-2.json.gz",
-          "sha256": "cf02969083d5e6e8be4abdf02d689568f29b8474cecc497b6dc9c5b66641f8dd"
+          "file": "data/sources/imperialism/updates/20261203T155348Z/team-2026-2.json.gz",
+          "sha256": "ea1377065163f858e50127b97a5dc89b16ad356e9984f8be60eb13468c7783e0"
         },
         {
           "url": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/teams/2026/schedule?season=2026&seasontype=3",
-          "file": "data/sources/imperialism/updates/20261202T114951Z/team-2026-3.json.gz",
-          "sha256": "d9ebf57935b1a5b785c215358c0185c83961f02833532f3b044703491dfde0d7"
+          "file": "data/sources/imperialism/updates/20261203T155348Z/team-2026-3.json.gz",
+          "sha256": "9c5c597946cc7d4c42f2a6924f8628a19aecee3cae8ae39b618bb2bc76fed8a9"
         },
         {
           "url": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/teams/2032/schedule?season=2026&seasontype=2",
-          "file": "data/sources/imperialism/updates/20261202T114951Z/team-2032-2.json.gz",
-          "sha256": "662528ff0026642d61f55323c0ee9cb0a539129eb36e6d1e9871d1d2840830d2"
+          "file": "data/sources/imperialism/updates/20261203T155348Z/team-2032-2.json.gz",
+          "sha256": "5dc53d77f780febf2da20227f34a805177f55a0eb8a34de19688d2963f40eb95"
         },
         {
           "url": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/teams/2032/schedule?season=2026&seasontype=3",
-          "file": "data/sources/imperialism/updates/20261202T114951Z/team-2032-3.json.gz",
-          "sha256": "d96f2870d889d41128e67b120e1785d6e9f2b4197095a0ebcbee44686af75e6e"
+          "file": "data/sources/imperialism/updates/20261203T155348Z/team-2032-3.json.gz",
+          "sha256": "01c29e7920ec417b00fde003a36fab727496b3a69a310e1a5044834b22b0b568"
         },
         {
           "url": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/teams/2050/schedule?season=2026&seasontype=2",
-          "file": "data/sources/imperialism/updates/20261202T114951Z/team-2050-2.json.gz",
-          "sha256": "673be2b661aafb56ea5fd45d0f1f0de9ad51c2f8b3c932c7bd16aa4a519ef5c6"
+          "file": "data/sources/imperialism/updates/20261203T155348Z/team-2050-2.json.gz",
+          "sha256": "88a669de6ee7610a821ed53a9f406d56963d2c86816c54fb9736e89d886c4b03"
         },
         {
           "url": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/teams/2050/schedule?season=2026&seasontype=3",
-          "file": "data/sources/imperialism/updates/20261202T114951Z/team-2050-3.json.gz",
-          "sha256": "921df7881113b21459f9dc1f01e3fbe2d4199b652524de657e44c91ff37651c3"
+          "file": "data/sources/imperialism/updates/20261203T155348Z/team-2050-3.json.gz",
+          "sha256": "b827306c308a194f2cfba721679bfd6f79f2c952be0536272ea67a4de411795b"
         },
         {
           "url": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/teams/2084/schedule?season=2026&seasontype=2",
-          "file": "data/sources/imperialism/updates/20261202T114951Z/team-2084-2.json.gz",
-          "sha256": "1a7ec2d8bff38f0f6bd3da66847f50ee30ba557a6a45e1c3434851111053015e"
+          "file": "data/sources/imperialism/updates/20261203T155348Z/team-2084-2.json.gz",
+          "sha256": "f115ccaf22db038037f408a4c342e61d3b5508b5494b0daf5de25419149c4ed7"
         },
         {
           "url": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/teams/2084/schedule?season=2026&seasontype=3",
-          "file": "data/sources/imperialism/updates/20261202T114951Z/team-2084-3.json.gz",
-          "sha256": "7e9439bbcad056caefc75fe7ff91b4f8c559708db0e702a5b734bcc4ec3c90de"
+          "file": "data/sources/imperialism/updates/20261203T155348Z/team-2084-3.json.gz",
+          "sha256": "6446a7244db06ffee86ab0d5357eaffbe61755e32b7f7f40c4a68f2b15952b12"
         },
         {
           "url": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/teams/2116/schedule?season=2026&seasontype=2",
-          "file": "data/sources/imperialism/updates/20261202T114951Z/team-2116-2.json.gz",
-          "sha256": "60d8eb7df7d11c2b70c106267b6700169bc3d9840080e80ac49340a2800feb3c"
+          "file": "data/sources/imperialism/updates/20261203T155348Z/team-2116-2.json.gz",
+          "sha256": "403676de687a343e97cb1b2a512ca91f3754211dafdc3a823aedc71451e84726"
         },
         {
           "url": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/teams/2116/schedule?season=2026&seasontype=3",
-          "file": "data/sources/imperialism/updates/20261202T114951Z/team-2116-3.json.gz",
-          "sha256": "784da840d2f01bb8fb0ea42e19674ede9721092f2e64040ffdaab10d33e0250c"
+          "file": "data/sources/imperialism/updates/20261203T155348Z/team-2116-3.json.gz",
+          "sha256": "99936b9436d388f0844967371ddd4fb25a9e6d01e92f68e045b90ed1e5d589c2"
         },
         {
           "url": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/teams/2117/schedule?season=2026&seasontype=2",
-          "file": "data/sources/imperialism/updates/20261202T114951Z/team-2117-2.json.gz",
-          "sha256": "9db0bcec24cdc82c4a7f16264e196eb27ca0571b0d7db6332daa588e0d74593e"
+          "file": "data/sources/imperialism/updates/20261203T155348Z/team-2117-2.json.gz",
+          "sha256": "161141f039d7c688887ee5bfe3b776e1f6863a9436e9e94c9b522604dfaef878"
         },
         {
           "url": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/teams/2117/schedule?season=2026&seasontype=3",
-          "file": "data/sources/imperialism/updates/20261202T114951Z/team-2117-3.json.gz",
-          "sha256": "bde5c3934863eabbb411771c0f064fa8a554721c50ea3cdacd63d78ac9cba4e5"
+          "file": "data/sources/imperialism/updates/20261203T155348Z/team-2117-3.json.gz",
+          "sha256": "1e85eff5e95fa38694998b0b5a348fa23d31e0ecfac923aaba47a2535bab6a39"
         },
         {
           "url": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/teams/2132/schedule?season=2026&seasontype=2",
-          "file": "data/sources/imperialism/updates/20261202T114951Z/team-2132-2.json.gz",
-          "sha256": "8c2ede565f2a84e47a3b1dcb0b870c706e8117e808bcf2ea09603c3afc2dd1b6"
+          "file": "data/sources/imperialism/updates/20261203T155348Z/team-2132-2.json.gz",
+          "sha256": "69b8558824725c8fa1a31f1d4b4b5433b43ead21288729086ffdef8c7ede649a"
         },
         {
           "url": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/teams/2132/schedule?season=2026&seasontype=3",
-          "file": "data/sources/imperialism/updates/20261202T114951Z/team-2132-3.json.gz",
-          "sha256": "ffb3aefb4ea7be5f6c69aff15f02147cb39d426e0872c0a00c592dcdfa74ca79"
+          "file": "data/sources/imperialism/updates/20261203T155348Z/team-2132-3.json.gz",
+          "sha256": "7e830d6c4abb48518d4c5b506080beb17b462153c8018e4451bcb99ba6dea5c3"
         },
         {
           "url": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/teams/2199/schedule?season=2026&seasontype=2",
-          "file": "data/sources/imperialism/updates/20261202T114951Z/team-2199-2.json.gz",
-          "sha256": "e252b8d754774889579668310bb92e60d8f853078354c1c3ccab17896d0841f4"
+          "file": "data/sources/imperialism/updates/20261203T155348Z/team-2199-2.json.gz",
+          "sha256": "8e127bf3855d4bae13a68e3f8f7742d46a6fd6e515be3bf835e5914dd50d950e"
         },
         {
           "url": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/teams/2199/schedule?season=2026&seasontype=3",
-          "file": "data/sources/imperialism/updates/20261202T114951Z/team-2199-3.json.gz",
-          "sha256": "a41f5cad99cbdf4784e72256d7e8ed28a1e82a6253e62fb2dfd26cc2535702da"
+          "file": "data/sources/imperialism/updates/20261203T155348Z/team-2199-3.json.gz",
+          "sha256": "55f8d40ec34b3abf7ad03ee616a7ae64dd4f38245d4ced705501703afed5da3f"
         },
         {
           "url": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/teams/2226/schedule?season=2026&seasontype=2",
-          "file": "data/sources/imperialism/updates/20261202T114951Z/team-2226-2.json.gz",
-          "sha256": "ae9d2ad3d67d8a384f69b5b89b048ba74cfa16a8c38b4966a102a460d44fd457"
+          "file": "data/sources/imperialism/updates/20261203T155348Z/team-2226-2.json.gz",
+          "sha256": "0326865c04f7f63ea15fcacf4f76103c099601a11e3460dfa187842a32a71c98"
         },
         {
           "url": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/teams/2226/schedule?season=2026&seasontype=3",
-          "file": "data/sources/imperialism/updates/20261202T114951Z/team-2226-3.json.gz",
-          "sha256": "bc9322b9e796a15b5427fb3e24004ae8dfb055dee2e23f809b126ce0e2913404"
+          "file": "data/sources/imperialism/updates/20261203T155348Z/team-2226-3.json.gz",
+          "sha256": "87d7d7036339b903830b75c60250daf1b289536be6402ee51e215b21a8b012c7"
         },
         {
           "url": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/teams/2229/schedule?season=2026&seasontype=2",
-          "file": "data/sources/imperialism/updates/20261202T114951Z/team-2229-2.json.gz",
-          "sha256": "67c0ba810fa7f52b5a43d6a9d2201c4baae23e147fee44fd8ae62403c57f5d07"
+          "file": "data/sources/imperialism/updates/20261203T155348Z/team-2229-2.json.gz",
+          "sha256": "f44b4c8934f756ad1af1b51a4e76f926d816ffce9031dc1941e8f44349f136b5"
         },
         {
           "url": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/teams/2229/schedule?season=2026&seasontype=3",
-          "file": "data/sources/imperialism/updates/20261202T114951Z/team-2229-3.json.gz",
-          "sha256": "f08220c60c16392f326f08821eb0815fe1f03c9cc656c55f5daf6525256bf15d"
+          "file": "data/sources/imperialism/updates/20261203T155348Z/team-2229-3.json.gz",
+          "sha256": "5ca7ed3767d4b1c903b01123357feb07ad474feebba126056bdc9b0f9b3b258e"
         },
         {
           "url": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/teams/2247/schedule?season=2026&seasontype=2",
-          "file": "data/sources/imperialism/updates/20261202T114951Z/team-2247-2.json.gz",
-          "sha256": "b406b4d25c70f5632b728620aa21873ba601c661232a3eb075a48d75cc679a55"
+          "file": "data/sources/imperialism/updates/20261203T155348Z/team-2247-2.json.gz",
+          "sha256": "47a3d3149ff38cf3daee5ba0ed9288455cd83a365167b6d9e72bd0b437cdf3c2"
         },
         {
           "url": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/teams/2247/schedule?season=2026&seasontype=3",
-          "file": "data/sources/imperialism/updates/20261202T114951Z/team-2247-3.json.gz",
-          "sha256": "d7805991f314f64330c27f0769ae8162992c99e63a16f9871d5f55f83a5266a5"
+          "file": "data/sources/imperialism/updates/20261203T155348Z/team-2247-3.json.gz",
+          "sha256": "3098d6d741b7fb2f5af5becbfd50b0667e49711c697b023361eb866e8ea3bef4"
         },
         {
           "url": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/teams/2294/schedule?season=2026&seasontype=2",
-          "file": "data/sources/imperialism/updates/20261202T114951Z/team-2294-2.json.gz",
-          "sha256": "9be717316e3f44802c04fe4db3ffca08c87d847fd00edf219e6b8ee1de97d42b"
+          "file": "data/sources/imperialism/updates/20261203T155348Z/team-2294-2.json.gz",
+          "sha256": "1dc3e4a5eb7c3bf809ee57e2ea1cdd654fa04d9624a4c7bc304321bf11ee2a10"
         },
         {
           "url": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/teams/2294/schedule?season=2026&seasontype=3",
-          "file": "data/sources/imperialism/updates/20261202T114951Z/team-2294-3.json.gz",
-          "sha256": "a4ffcfab163cd821f8db79dcfba7cf06b3d2b35c49d38cc9b394226b0aafcbb3"
+          "file": "data/sources/imperialism/updates/20261203T155348Z/team-2294-3.json.gz",
+          "sha256": "ed64366613ac87f7055874573f4e7b82260a753a665938794585c1c3a9e79215"
         },
         {
           "url": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/teams/2305/schedule?season=2026&seasontype=2",
-          "file": "data/sources/imperialism/updates/20261202T114951Z/team-2305-2.json.gz",
-          "sha256": "785ce52fcfd2488b2c98f41450342231e43ad95cb17be3f77eb50b6437c28c52"
+          "file": "data/sources/imperialism/updates/20261203T155348Z/team-2305-2.json.gz",
+          "sha256": "30682e38346b1c264052c19384b16de90eb0179907ad53af997c8b846d5730fa"
         },
         {
           "url": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/teams/2305/schedule?season=2026&seasontype=3",
-          "file": "data/sources/imperialism/updates/20261202T114951Z/team-2305-3.json.gz",
-          "sha256": "e364d09328f6b1222b9d918dd7ad5f06114045846bc71a21d3c2574a5f188e06"
+          "file": "data/sources/imperialism/updates/20261203T155348Z/team-2305-3.json.gz",
+          "sha256": "8d5fc09b4d22e0835c66e9495f1a7e85f07c9ff93679ba447e05b4c4a10d6b0b"
         },
         {
           "url": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/teams/2306/schedule?season=2026&seasontype=2",
-          "file": "data/sources/imperialism/updates/20261202T114951Z/team-2306-2.json.gz",
-          "sha256": "70b86af8b0786c322295374805697fa9b0b6617a460030516ae75debbe70e22d"
+          "file": "data/sources/imperialism/updates/20261203T155348Z/team-2306-2.json.gz",
+          "sha256": "5cc0fe35733bc72934e79263bd5713ce8c40fb4cc4e39fcf7a3df8d7e7acaca4"
         },
         {
           "url": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/teams/2306/schedule?season=2026&seasontype=3",
-          "file": "data/sources/imperialism/updates/20261202T114951Z/team-2306-3.json.gz",
-          "sha256": "e08e85092781474bc9ed414e6d98142025b82c5b61d3c1f0e793c722e2d92e59"
+          "file": "data/sources/imperialism/updates/20261203T155348Z/team-2306-3.json.gz",
+          "sha256": "7a0b7c43c859e7bc379ec341c2526fcaf1b3ad439e98c92bb07b61890e410085"
         },
         {
           "url": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/teams/2309/schedule?season=2026&seasontype=2",
-          "file": "data/sources/imperialism/updates/20261202T114951Z/team-2309-2.json.gz",
-          "sha256": "7c6557b2e794b164c25dffc101fcb15ed5a9a76af812c92484317510d4faeda9"
+          "file": "data/sources/imperialism/updates/20261203T155348Z/team-2309-2.json.gz",
+          "sha256": "d738b51871113bdd4e4848cd19cdef022adc5484a6168f317c679d1b0c43c683"
         },
         {
           "url": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/teams/2309/schedule?season=2026&seasontype=3",
-          "file": "data/sources/imperialism/updates/20261202T114951Z/team-2309-3.json.gz",
-          "sha256": "0535fdb0bbe7c1857c0d1dbfadc3ef953ad43220676a8695888735328aa1bb64"
+          "file": "data/sources/imperialism/updates/20261203T155348Z/team-2309-3.json.gz",
+          "sha256": "b48d5bead3c92daf24bb5952629424404beb17499d333023e1cc5c0b53141737"
         },
         {
           "url": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/teams/2335/schedule?season=2026&seasontype=2",
-          "file": "data/sources/imperialism/updates/20261202T114951Z/team-2335-2.json.gz",
-          "sha256": "eba54ee55ee709a6403e1e06f3e8e268a8b4ba880d41e24fa96b380149dcb331"
+          "file": "data/sources/imperialism/updates/20261203T155348Z/team-2335-2.json.gz",
+          "sha256": "5df5912b1f07197fcdf70b3d26e6819cc3d48882ac112eb4c87aab31f215b350"
         },
         {
           "url": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/teams/2335/schedule?season=2026&seasontype=3",
-          "file": "data/sources/imperialism/updates/20261202T114951Z/team-2335-3.json.gz",
-          "sha256": "0c87fb34335e514f7e6615234212d504683c8b76df2db91fbf320a4ffb53c040"
+          "file": "data/sources/imperialism/updates/20261203T155348Z/team-2335-3.json.gz",
+          "sha256": "35fe1b88526083e66cb5e91812a6237bbf7316df6f659d1f44cb3d0fe21613c4"
         },
         {
           "url": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/teams/2348/schedule?season=2026&seasontype=2",
-          "file": "data/sources/imperialism/updates/20261202T114951Z/team-2348-2.json.gz",
-          "sha256": "4a1bc9b4729fc849facaf55e022c3d1e677f8fca676099bb48f96d9caf8fb8f0"
+          "file": "data/sources/imperialism/updates/20261203T155348Z/team-2348-2.json.gz",
+          "sha256": "1cb9aeccfe47cc9f655ba6a05ac6de7bece9943513ae06a13c76d056ea70743c"
         },
         {
           "url": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/teams/2348/schedule?season=2026&seasontype=3",
-          "file": "data/sources/imperialism/updates/20261202T114951Z/team-2348-3.json.gz",
-          "sha256": "b43247ecb369288ecce5705861d3147eb3d1968ff8d2c7c481ba6be8e77fd744"
+          "file": "data/sources/imperialism/updates/20261203T155348Z/team-2348-3.json.gz",
+          "sha256": "e6c864240f6898ef2bdce2fb8d4ea02beb759afb9c4cf1fef78fa4a8c235b58b"
         },
         {
           "url": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/teams/2390/schedule?season=2026&seasontype=2",
-          "file": "data/sources/imperialism/updates/20261202T114951Z/team-2390-2.json.gz",
-          "sha256": "64782f49d11fe5851aee3add44b463411ba3a6a005ceb6340ce7b279eb4bc471"
+          "file": "data/sources/imperialism/updates/20261203T155348Z/team-2390-2.json.gz",
+          "sha256": "10697bc8d52a9b2f5e28a2699ab1eec0cf528c0fb21c9b69a5ae9f8fc8363dee"
         },
         {
           "url": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/teams/2390/schedule?season=2026&seasontype=3",
-          "file": "data/sources/imperialism/updates/20261202T114951Z/team-2390-3.json.gz",
-          "sha256": "f82faa624f4ac813c36101bbd21c83e2ae20da2bdf3b971ca2c5f0631d651f6a"
+          "file": "data/sources/imperialism/updates/20261203T155348Z/team-2390-3.json.gz",
+          "sha256": "793d00d9ee1b8efbc68c86b7312db1a78e84dc83a442b456c0063aa4bacdde5c"
         },
         {
           "url": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/teams/2393/schedule?season=2026&seasontype=2",
-          "file": "data/sources/imperialism/updates/20261202T114951Z/team-2393-2.json.gz",
-          "sha256": "4483c1a194c71b390b887c50d787deccf67251aab8c1c60293e700849ea4ae52"
+          "file": "data/sources/imperialism/updates/20261203T155348Z/team-2393-2.json.gz",
+          "sha256": "b2b6e538ae4deade77ebc8de556d52841350c25f2aca94c74e7747a942f51ef5"
         },
         {
           "url": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/teams/2393/schedule?season=2026&seasontype=3",
-          "file": "data/sources/imperialism/updates/20261202T114951Z/team-2393-3.json.gz",
-          "sha256": "929a01b841712f9a89227a3e196feeffeefa047359e54802a4f6c1edf47aa29d"
+          "file": "data/sources/imperialism/updates/20261203T155348Z/team-2393-3.json.gz",
+          "sha256": "bf5a07cb2d064c3705108302009506db23f5dc1f5500240e4c4ede1018e42a0f"
         },
         {
           "url": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/teams/2426/schedule?season=2026&seasontype=2",
-          "file": "data/sources/imperialism/updates/20261202T114951Z/team-2426-2.json.gz",
-          "sha256": "34c4739e4fea60b0738fa388e0e726fe88ab7382fa6b1d7e7a946852ece1a48f"
+          "file": "data/sources/imperialism/updates/20261203T155348Z/team-2426-2.json.gz",
+          "sha256": "10ec1e7e377167eb78c7cfb4bf5e4340e17b51c6bf250b8422f919846ed2462a"
         },
         {
           "url": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/teams/2426/schedule?season=2026&seasontype=3",
-          "file": "data/sources/imperialism/updates/20261202T114951Z/team-2426-3.json.gz",
-          "sha256": "aaa0eb8e803edd3fda25a86753fc0896f94c541ea62e566aa834883cd0c48c8a"
+          "file": "data/sources/imperialism/updates/20261203T155348Z/team-2426-3.json.gz",
+          "sha256": "bd7ea2f6c356c3358d273430429a5b3740aa1ffa4b7db9f4ba8ec4cfe0471afa"
         },
         {
           "url": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/teams/2429/schedule?season=2026&seasontype=2",
-          "file": "data/sources/imperialism/updates/20261202T114951Z/team-2429-2.json.gz",
-          "sha256": "b1fc8bb7a2f110e7c4d046542481e3aa8b9e2571a4ad07d758669b8643cd5ae0"
+          "file": "data/sources/imperialism/updates/20261203T155348Z/team-2429-2.json.gz",
+          "sha256": "6d5a8d94763c002d839e2758d6613792a20eea47c94864d64295773ea2b5a88b"
         },
         {
           "url": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/teams/2429/schedule?season=2026&seasontype=3",
-          "file": "data/sources/imperialism/updates/20261202T114951Z/team-2429-3.json.gz",
-          "sha256": "63421d45b7f32f4cad3a1ac54ae9f40908d6aac6e7050c200b42592d866aea90"
+          "file": "data/sources/imperialism/updates/20261203T155348Z/team-2429-3.json.gz",
+          "sha256": "ed65cfc28af063a7127c4b8bd67c4fcaa941ee41db0f06e7721a072caa98600c"
         },
         {
           "url": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/teams/2433/schedule?season=2026&seasontype=2",
-          "file": "data/sources/imperialism/updates/20261202T114951Z/team-2433-2.json.gz",
-          "sha256": "97ca57b073d7ac36810bdf3e5c09ca18251c535a2be70a15f9aa61c8d24594e2"
+          "file": "data/sources/imperialism/updates/20261203T155348Z/team-2433-2.json.gz",
+          "sha256": "5bb2101424b21d5cec152f40c244679ecab80e647b7a5e3d5965f64cd8fb0a14"
         },
         {
           "url": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/teams/2433/schedule?season=2026&seasontype=3",
-          "file": "data/sources/imperialism/updates/20261202T114951Z/team-2433-3.json.gz",
-          "sha256": "e771b1a9d32ed5af74c8287d758a91e2d3f104e07aa33fff3c2ed2ad4f8bd2fc"
+          "file": "data/sources/imperialism/updates/20261203T155348Z/team-2433-3.json.gz",
+          "sha256": "081bd79e99b5a59c25e0ea9502b533aef42bbb086e8fc5c8d2ccdaa05ea3b167"
         },
         {
           "url": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/teams/2439/schedule?season=2026&seasontype=2",
-          "file": "data/sources/imperialism/updates/20261202T114951Z/team-2439-2.json.gz",
-          "sha256": "bfc8684e6e5df7db836fcd30566809e33bc5c7b3327b231a0a7de82c9c7ff6d1"
+          "file": "data/sources/imperialism/updates/20261203T155348Z/team-2439-2.json.gz",
+          "sha256": "965133c9b124712ce1a79fbe1446387aac3d8d19df2432a854e1a3b004f61d21"
         },
         {
           "url": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/teams/2439/schedule?season=2026&seasontype=3",
-          "file": "data/sources/imperialism/updates/20261202T114951Z/team-2439-3.json.gz",
-          "sha256": "866c2145b73d539fd9a24631d657d0d591e77684f49668750f8cd52c51455da6"
+          "file": "data/sources/imperialism/updates/20261203T155348Z/team-2439-3.json.gz",
+          "sha256": "15a82056c9b54cf01746b6eeb850409c39713a40a4ca9603e88d221f91029efa"
         },
         {
           "url": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/teams/2440/schedule?season=2026&seasontype=2",
-          "file": "data/sources/imperialism/updates/20261202T114951Z/team-2440-2.json.gz",
-          "sha256": "9a9c8e46f66c2bb7c76465a29a6fb975efe6c8ed4bba6da749798fdff1a4a142"
+          "file": "data/sources/imperialism/updates/20261203T155348Z/team-2440-2.json.gz",
+          "sha256": "bd49bcfd6b8371595a456076018c6cc597cd9daace3958563b2efde1c97bd4f7"
         },
         {
           "url": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/teams/2440/schedule?season=2026&seasontype=3",
-          "file": "data/sources/imperialism/updates/20261202T114951Z/team-2440-3.json.gz",
-          "sha256": "e0495983b42767a27aae53caad30ed30e3a4b44103a1fe881c529d710447d0f2"
+          "file": "data/sources/imperialism/updates/20261203T155348Z/team-2440-3.json.gz",
+          "sha256": "d85c0bb2f62a10854d01dbc159c70a6dfd9290d8b3cc264f2e78b5369acd05c3"
         },
         {
           "url": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/teams/2449/schedule?season=2026&seasontype=2",
-          "file": "data/sources/imperialism/updates/20261202T114951Z/team-2449-2.json.gz",
-          "sha256": "48fb15a19375c3089e88e0650c70fbddaad10722965655e2233a1147ad2b9361"
+          "file": "data/sources/imperialism/updates/20261203T155348Z/team-2449-2.json.gz",
+          "sha256": "f0ae62e154000d614be3f85b64bd6660603d2e4aabc9d02220db4527f6ab9937"
         },
         {
           "url": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/teams/2449/schedule?season=2026&seasontype=3",
-          "file": "data/sources/imperialism/updates/20261202T114951Z/team-2449-3.json.gz",
-          "sha256": "644927a43409176d7cc86d23bda520a067b24b39c1ff2024a5d9eb5b41a94e7f"
+          "file": "data/sources/imperialism/updates/20261203T155348Z/team-2449-3.json.gz",
+          "sha256": "e72935adefa79ede78d69d9049ac29eb01b022ca33e6c4bd589eb43c1fefc566"
         },
         {
           "url": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/teams/2459/schedule?season=2026&seasontype=2",
-          "file": "data/sources/imperialism/updates/20261202T114951Z/team-2459-2.json.gz",
-          "sha256": "75aa529d7d09421cbbd2f4050467f0ba0a8e0d551482946c3a115a90a96450c9"
+          "file": "data/sources/imperialism/updates/20261203T155348Z/team-2459-2.json.gz",
+          "sha256": "e90446e4624c4dbd3b28bbb0d1e0c1aa4d3d114139c5d4da7c10eb6c24c83a0c"
         },
         {
           "url": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/teams/2459/schedule?season=2026&seasontype=3",
-          "file": "data/sources/imperialism/updates/20261202T114951Z/team-2459-3.json.gz",
-          "sha256": "9a7275d70cbdbf24595898bac72b134a1d171434a548415ed4e8c27ed5fa92d1"
+          "file": "data/sources/imperialism/updates/20261203T155348Z/team-2459-3.json.gz",
+          "sha256": "47f8062c87ecc4b0a62419d940307093ed95660fb1dc7452e6b5861153b5e2db"
         },
         {
           "url": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/teams/2483/schedule?season=2026&seasontype=2",
-          "file": "data/sources/imperialism/updates/20261202T114951Z/team-2483-2.json.gz",
-          "sha256": "b9d4d77f8626fdd221279974e9dc080c0ff01a763012e55f7c2282a2ab51b5bd"
+          "file": "data/sources/imperialism/updates/20261203T155348Z/team-2483-2.json.gz",
+          "sha256": "915ca6783770617ce1d1398b8a7ff59cf3edaffeb2ccd80f50c651b421293440"
         },
         {
           "url": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/teams/2483/schedule?season=2026&seasontype=3",
-          "file": "data/sources/imperialism/updates/20261202T114951Z/team-2483-3.json.gz",
-          "sha256": "77df8ceaf76fc9d59b20364b33fe096db73bf278f38503f62882fedbd79c11fc"
+          "file": "data/sources/imperialism/updates/20261203T155348Z/team-2483-3.json.gz",
+          "sha256": "ae343b5b257b4651a1b7e87e1f98d66f7aeefdd310fea3fcb9f29b8ddf85f3e6"
         },
         {
           "url": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/teams/2509/schedule?season=2026&seasontype=2",
-          "file": "data/sources/imperialism/updates/20261202T114951Z/team-2509-2.json.gz",
-          "sha256": "cdedc59a2f3ed8aed7c316785d53c5c1d4d83f361f577f73f78209aa7d5ee2d3"
+          "file": "data/sources/imperialism/updates/20261203T155348Z/team-2509-2.json.gz",
+          "sha256": "0ea868ec336e6c16a97c036b335dd293aea14c0e205a5ecc7e8bde696d8be01e"
         },
         {
           "url": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/teams/2509/schedule?season=2026&seasontype=3",
-          "file": "data/sources/imperialism/updates/20261202T114951Z/team-2509-3.json.gz",
-          "sha256": "f40e6e1932fbee965c7ea790ac0dd9cccaf1a6d56ca0b27fcf0eeeb0b1941005"
+          "file": "data/sources/imperialism/updates/20261203T155348Z/team-2509-3.json.gz",
+          "sha256": "e05c3020c2e1b5bf52ca3cc862be637050d4ad13d595dd23f9fc557bb071ecc3"
         },
         {
           "url": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/teams/2534/schedule?season=2026&seasontype=2",
-          "file": "data/sources/imperialism/updates/20261202T114951Z/team-2534-2.json.gz",
-          "sha256": "a02e12172316b4bddf77781f1219aecf1e8b7b696be7f4a0d00be50a88032582"
+          "file": "data/sources/imperialism/updates/20261203T155348Z/team-2534-2.json.gz",
+          "sha256": "caa2fdd746b3a79e93990de41f522b37d085fcf153d9c8508401c72209efb46b"
         },
         {
           "url": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/teams/2534/schedule?season=2026&seasontype=3",
-          "file": "data/sources/imperialism/updates/20261202T114951Z/team-2534-3.json.gz",
-          "sha256": "0b5581299be5befd298267026c4302e0ee43c7624622c03c487109ed4779f861"
+          "file": "data/sources/imperialism/updates/20261203T155348Z/team-2534-3.json.gz",
+          "sha256": "1f78f730688ae3f82450ad06620d69d16f7305565a803f6de9cbcb3f3f3b0ec9"
         },
         {
           "url": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/teams/2567/schedule?season=2026&seasontype=2",
-          "file": "data/sources/imperialism/updates/20261202T114951Z/team-2567-2.json.gz",
-          "sha256": "aab8d8340a04e4de75bc025a3346b9eda70b8e7961536ff6df0fbab2c8fc70ca"
+          "file": "data/sources/imperialism/updates/20261203T155348Z/team-2567-2.json.gz",
+          "sha256": "80c7507049fdbed98ff1b857c6c1b09c2a7d42f7ac931f49a4a19111790ed9a0"
         },
         {
           "url": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/teams/2567/schedule?season=2026&seasontype=3",
-          "file": "data/sources/imperialism/updates/20261202T114951Z/team-2567-3.json.gz",
-          "sha256": "bd2db018b3febce8e57253339d9d7354d8b9c4b71977895dafd87c5581f1962b"
+          "file": "data/sources/imperialism/updates/20261203T155348Z/team-2567-3.json.gz",
+          "sha256": "407e7f5cd55c0429967643f8531739cdc6e82cd00c5bd74bfc8548ae7eaad377"
         },
         {
           "url": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/teams/2572/schedule?season=2026&seasontype=2",
-          "file": "data/sources/imperialism/updates/20261202T114951Z/team-2572-2.json.gz",
-          "sha256": "e0d118034e28949b4f9f51103eb786cce303cb9d97b1c71f9fe017c7da165d9f"
+          "file": "data/sources/imperialism/updates/20261203T155348Z/team-2572-2.json.gz",
+          "sha256": "8e40b55ec151d64c5650d75437548c42910ec8e060e4ef55612a3a4058a239b3"
         },
         {
           "url": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/teams/2572/schedule?season=2026&seasontype=3",
-          "file": "data/sources/imperialism/updates/20261202T114951Z/team-2572-3.json.gz",
-          "sha256": "1270d3a6a6ccffb501afeeba429267942f4e59bcac9353dc1d1ddb4ca18a0ebd"
+          "file": "data/sources/imperialism/updates/20261203T155348Z/team-2572-3.json.gz",
+          "sha256": "0ce2d279dcb096b0c779475bc0ae814506092dd9f4f29609677cafcabac1f905"
         },
         {
           "url": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/teams/2579/schedule?season=2026&seasontype=2",
-          "file": "data/sources/imperialism/updates/20261202T114951Z/team-2579-2.json.gz",
-          "sha256": "08f359fa3f3ae75394ab1045f1e02d24e1180cc84dc2aef2642958a145d1cedd"
+          "file": "data/sources/imperialism/updates/20261203T155348Z/team-2579-2.json.gz",
+          "sha256": "99a58c3a6bd08567f8e79b3b1bb2bc7c020c4aff60310ba0e753fd040442327d"
         },
         {
           "url": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/teams/2579/schedule?season=2026&seasontype=3",
-          "file": "data/sources/imperialism/updates/20261202T114951Z/team-2579-3.json.gz",
-          "sha256": "5f71f57280513151bac242fd009e5ab2bae995a6ff3262f2bda370b29a79fd42"
+          "file": "data/sources/imperialism/updates/20261203T155348Z/team-2579-3.json.gz",
+          "sha256": "f81ca3856788b4422fd25f3144d214128886761569f65f541aafc2d597f3f6b8"
         },
         {
           "url": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/teams/2623/schedule?season=2026&seasontype=2",
-          "file": "data/sources/imperialism/updates/20261202T114951Z/team-2623-2.json.gz",
-          "sha256": "c399451e200fff3edf6f85758c430424e8353e49aec6501b9996162217a8193d"
+          "file": "data/sources/imperialism/updates/20261203T155348Z/team-2623-2.json.gz",
+          "sha256": "a0d560747463508be03648a22897bf9a603b712df227ba0c19518648a1a50081"
         },
         {
           "url": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/teams/2623/schedule?season=2026&seasontype=3",
-          "file": "data/sources/imperialism/updates/20261202T114951Z/team-2623-3.json.gz",
-          "sha256": "b2bfe71bf288c0d5b3e2832d80caedb5d4f02d0fdeaad54e4e941f339fe87c6a"
+          "file": "data/sources/imperialism/updates/20261203T155348Z/team-2623-3.json.gz",
+          "sha256": "6ce92a80fc2271d86f7cd7e11e4385a214436fc838622a9e4b0908bac31c08bc"
         },
         {
           "url": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/teams/2628/schedule?season=2026&seasontype=2",
-          "file": "data/sources/imperialism/updates/20261202T114951Z/team-2628-2.json.gz",
-          "sha256": "c0fa69c5e4c26e7f2c455ad676f84a02ef8ff84184b8f93a8eaf3b9fd23a2f60"
+          "file": "data/sources/imperialism/updates/20261203T155348Z/team-2628-2.json.gz",
+          "sha256": "1f78e7f9b76c89b08999a1757efc0b2e04b74ad6a5fbf13d0d8a4473941c6435"
         },
         {
           "url": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/teams/2628/schedule?season=2026&seasontype=3",
-          "file": "data/sources/imperialism/updates/20261202T114951Z/team-2628-3.json.gz",
-          "sha256": "d72ef7aa553f9f956cf3d068e41ce8cc4ba85c6b7cfbaf2fc68b94c869a0a132"
+          "file": "data/sources/imperialism/updates/20261203T155348Z/team-2628-3.json.gz",
+          "sha256": "f34937640b8965b8647456d7669e9e433f10158d1b182a09b8bb77196f0c5dd6"
         },
         {
           "url": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/teams/2633/schedule?season=2026&seasontype=2",
-          "file": "data/sources/imperialism/updates/20261202T114951Z/team-2633-2.json.gz",
-          "sha256": "e67fcd631f6b93b1eff8f1911820e5dffa8722324a21e016f0aca93b2ad9f40c"
+          "file": "data/sources/imperialism/updates/20261203T155348Z/team-2633-2.json.gz",
+          "sha256": "bda9efbc8e527bd41d1b43b58c0eeab5569a4c53eff8c7d42ccd27a828bff8a5"
         },
         {
           "url": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/teams/2633/schedule?season=2026&seasontype=3",
-          "file": "data/sources/imperialism/updates/20261202T114951Z/team-2633-3.json.gz",
-          "sha256": "993a9551bb6dd9887c6bfd8775b07b2d8cad6632e8adc7afa730c6eb3402db4c"
+          "file": "data/sources/imperialism/updates/20261203T155348Z/team-2633-3.json.gz",
+          "sha256": "4fc032fea1f7cd6f782d8af437bcfb455e089e90efe533eef162bc7f97cbd15a"
         },
         {
           "url": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/teams/2636/schedule?season=2026&seasontype=2",
-          "file": "data/sources/imperialism/updates/20261202T114951Z/team-2636-2.json.gz",
-          "sha256": "8e46c002dd9291a26f4f92162380f2c406cab885cfe072c39a83f693ab4501f4"
+          "file": "data/sources/imperialism/updates/20261203T155348Z/team-2636-2.json.gz",
+          "sha256": "e16737a7b833b76d5bea8852e11ae7958e32e3dba0dc8b1e230795d75aca7f29"
         },
         {
           "url": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/teams/2636/schedule?season=2026&seasontype=3",
-          "file": "data/sources/imperialism/updates/20261202T114951Z/team-2636-3.json.gz",
-          "sha256": "63ff7f2436770cc2b0a91792993ede2b2e68e0aaa28e851afd7dbbc28a10d9a1"
+          "file": "data/sources/imperialism/updates/20261203T155348Z/team-2636-3.json.gz",
+          "sha256": "e56edfa334a2a89500c5ea7ee194dbbd7b0bfcd517644e9b5fb6cc574a5210f7"
         },
         {
           "url": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/teams/2638/schedule?season=2026&seasontype=2",
-          "file": "data/sources/imperialism/updates/20261202T114951Z/team-2638-2.json.gz",
-          "sha256": "d228b9661052d0b297ab452887c3ddc07f8092bf0a7f4a5120992413bf971aa2"
+          "file": "data/sources/imperialism/updates/20261203T155348Z/team-2638-2.json.gz",
+          "sha256": "5efd90a1783391dffb211f20b09033a8d0ca1992bf573564d0e7054721aeb5cf"
         },
         {
           "url": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/teams/2638/schedule?season=2026&seasontype=3",
-          "file": "data/sources/imperialism/updates/20261202T114951Z/team-2638-3.json.gz",
-          "sha256": "a56a0b829deccaf0dc0ff5aa428213d912864c93455238dcb18728fe8ae90217"
+          "file": "data/sources/imperialism/updates/20261203T155348Z/team-2638-3.json.gz",
+          "sha256": "2503fe7bb495d3ab3994acb560179b0146e68cf60cc308f0091402f5680379f9"
         },
         {
           "url": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/teams/2641/schedule?season=2026&seasontype=2",
-          "file": "data/sources/imperialism/updates/20261202T114951Z/team-2641-2.json.gz",
-          "sha256": "1d29190fb4d67262166863378638810b5b34fe2748b8d824425bb92926676e25"
+          "file": "data/sources/imperialism/updates/20261203T155348Z/team-2641-2.json.gz",
+          "sha256": "3d9a65b4c96330e8958961c77a43e6ed8c26877ce1060cc3b8f9f39ce3204a65"
         },
         {
           "url": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/teams/2641/schedule?season=2026&seasontype=3",
-          "file": "data/sources/imperialism/updates/20261202T114951Z/team-2641-3.json.gz",
-          "sha256": "3889f8113b23357a4bb7ce514ed60d536b47be93f53b5b6bd84109d6e2fbef22"
+          "file": "data/sources/imperialism/updates/20261203T155348Z/team-2641-3.json.gz",
+          "sha256": "a3c0696a491c85eb91af6644e62f31bfd8e64f6ae124daf171dccd9183d3c39b"
         },
         {
           "url": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/teams/2649/schedule?season=2026&seasontype=2",
-          "file": "data/sources/imperialism/updates/20261202T114951Z/team-2649-2.json.gz",
-          "sha256": "735158b8515d13542bbeebe4ba6e7e97e7225b92855b3e203d2fc68f5fc6526b"
+          "file": "data/sources/imperialism/updates/20261203T155348Z/team-2649-2.json.gz",
+          "sha256": "0928514deabbadd3283ab01e58d18ef9cfc6830326fe8d42907588ca29bbd74c"
         },
         {
           "url": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/teams/2649/schedule?season=2026&seasontype=3",
-          "file": "data/sources/imperialism/updates/20261202T114951Z/team-2649-3.json.gz",
-          "sha256": "c15c0b049a4df0092887b71b6c5ab5631590c2135167201215a3a6da3ffbe8aa"
+          "file": "data/sources/imperialism/updates/20261203T155348Z/team-2649-3.json.gz",
+          "sha256": "e45c8d44c17cf30cf452fa573d1d4ff496b384e025de77bd15f059f693afcce0"
         },
         {
           "url": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/teams/2653/schedule?season=2026&seasontype=2",
-          "file": "data/sources/imperialism/updates/20261202T114951Z/team-2653-2.json.gz",
-          "sha256": "822c31bba423cfe859ba7f408079cbd358efa9f2f43647a563d00857be6a08c3"
+          "file": "data/sources/imperialism/updates/20261203T155348Z/team-2653-2.json.gz",
+          "sha256": "7bd5683d3de50f8cc5926318b899525917679ce414ae77d194605bc9f27b60c3"
         },
         {
           "url": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/teams/2653/schedule?season=2026&seasontype=3",
-          "file": "data/sources/imperialism/updates/20261202T114951Z/team-2653-3.json.gz",
-          "sha256": "a1da944b502c14dca62b7baecfe7541e00d41fdcdba985e18c177d0460baf92d"
+          "file": "data/sources/imperialism/updates/20261203T155348Z/team-2653-3.json.gz",
+          "sha256": "88014f3b89b8ed936e60d78916302486275cc11b0467635c6eb200f3e635de0a"
         },
         {
           "url": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/teams/2655/schedule?season=2026&seasontype=2",
-          "file": "data/sources/imperialism/updates/20261202T114951Z/team-2655-2.json.gz",
-          "sha256": "ace6019a0c29e075c4a96c820155bdeaa7cee5990c31f08165aa9c7bec05c921"
+          "file": "data/sources/imperialism/updates/20261203T155348Z/team-2655-2.json.gz",
+          "sha256": "933fcf14f5ccf9e51df3345a6b67ea6780ada36c1fcb518457abe8c310e4b17c"
         },
         {
           "url": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/teams/2655/schedule?season=2026&seasontype=3",
-          "file": "data/sources/imperialism/updates/20261202T114951Z/team-2655-3.json.gz",
-          "sha256": "df0f32185bdfd6afc4c8587ddf925b16baef75e558472ec4066e0551fd88671c"
+          "file": "data/sources/imperialism/updates/20261203T155348Z/team-2655-3.json.gz",
+          "sha256": "0a8b570b22508bef008218f1771fc0f4d1a253367b3ba8ce15ad4b14cb398864"
         },
         {
           "url": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/teams/2711/schedule?season=2026&seasontype=2",
-          "file": "data/sources/imperialism/updates/20261202T114951Z/team-2711-2.json.gz",
-          "sha256": "acd45d13598086c6632ecf8aa26c4846f6f4ff4be2b14f6a29d3d002215b65e7"
+          "file": "data/sources/imperialism/updates/20261203T155348Z/team-2711-2.json.gz",
+          "sha256": "c08104ee04fb83b1ead95897fe6aaae8fe43263b6180faa288566a61a671c6af"
         },
         {
           "url": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/teams/2711/schedule?season=2026&seasontype=3",
-          "file": "data/sources/imperialism/updates/20261202T114951Z/team-2711-3.json.gz",
-          "sha256": "962fd403871168a35cb89c186d48e101ff8c32e1f1410b01c0d5e26d1bbf9f1a"
+          "file": "data/sources/imperialism/updates/20261203T155348Z/team-2711-3.json.gz",
+          "sha256": "fbf124ad195c318eef6417acf9106d7117390620cefa56953fbd220d2b9d4169"
         },
         {
           "url": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/teams/2751/schedule?season=2026&seasontype=2",
-          "file": "data/sources/imperialism/updates/20261202T114951Z/team-2751-2.json.gz",
-          "sha256": "b68b4df8b955ed97b064a922699b3034dc340fde770f3b328568ddf96022e0a5"
+          "file": "data/sources/imperialism/updates/20261203T155348Z/team-2751-2.json.gz",
+          "sha256": "4a1f707d076e43fab9f9bae0c30a822b85522b58b66cbdd565c667c7eef16aac"
         },
         {
           "url": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/teams/2751/schedule?season=2026&seasontype=3",
-          "file": "data/sources/imperialism/updates/20261202T114951Z/team-2751-3.json.gz",
-          "sha256": "36e98250e9d4109572473822c545593c3eb76d449477f58a75af5138642d7e14"
+          "file": "data/sources/imperialism/updates/20261203T155348Z/team-2751-3.json.gz",
+          "sha256": "1d1877c348e7d0debbe13925f426c48005b01c3c8f5fff1e3b6c36b4d1438191"
         },
         {
           "url": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/scoreboard?dates=20261127&groups=80&limit=500",
-          "file": "data/sources/imperialism/updates/20261202T114951Z/scores-20261127-80.json.gz",
+          "file": "data/sources/imperialism/updates/20261203T155348Z/scores-20261127-80.json.gz",
           "sha256": "d7f59d7026493e40fb7cae3f9009a6037f2cc45fee386090e28ad351f87e043d"
         },
         {
           "url": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/scoreboard?dates=20261127&groups=81&limit=500",
-          "file": "data/sources/imperialism/updates/20261202T114951Z/scores-20261127-81.json.gz",
+          "file": "data/sources/imperialism/updates/20261203T155348Z/scores-20261127-81.json.gz",
           "sha256": "f43b6528022d66a3f8cea4b0d955e1c6d1cd83cb79e15a353ada3fe532d2f53b"
         },
         {
           "url": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/scoreboard?dates=20261127&groups=35&limit=500",
-          "file": "data/sources/imperialism/updates/20261202T114951Z/scores-20261127-35.json.gz",
+          "file": "data/sources/imperialism/updates/20261203T155348Z/scores-20261127-35.json.gz",
           "sha256": "de4188a45bee1dd21c35a580e730e08c7806ecd9df55ec01d7b134cf801a5dff"
         },
         {
           "url": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/scoreboard?dates=20261127&groups=37&limit=500",
-          "file": "data/sources/imperialism/updates/20261202T114951Z/scores-20261127-37.json.gz",
+          "file": "data/sources/imperialism/updates/20261203T155348Z/scores-20261127-37.json.gz",
           "sha256": "2a20c864dc960cfa77b3e0dd43d782e16bcadef1965d5b0b5c908c838bb16124"
         },
         {
           "url": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/scoreboard?dates=20261128&groups=80&limit=500",
-          "file": "data/sources/imperialism/updates/20261202T114951Z/scores-20261128-80.json.gz",
-          "sha256": "a4111d45c099e3af185579cca5c511e0144b1fcd517392e3ef11dbdcd2db27ba"
+          "file": "data/sources/imperialism/updates/20261203T155348Z/scores-20261128-80.json.gz",
+          "sha256": "5a26622ea8e97ca4bd53b8389e5474a8809a1b6be3dfab35ca5eb534cdbd8d04"
         },
         {
           "url": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/scoreboard?dates=20261128&groups=81&limit=500",
-          "file": "data/sources/imperialism/updates/20261202T114951Z/scores-20261128-81.json.gz",
-          "sha256": "8999283e45fc4cd2638772db7b23fb6a531a1ab8dc659e7a62633e170c045222"
+          "file": "data/sources/imperialism/updates/20261203T155348Z/scores-20261128-81.json.gz",
+          "sha256": "2d8a5e939ab6461a6a1dc64c6ce1ea1fb3dfbf52280da8ecc03e0bfccaa0a046"
         },
         {
           "url": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/scoreboard?dates=20261128&groups=35&limit=500",
-          "file": "data/sources/imperialism/updates/20261202T114951Z/scores-20261128-35.json.gz",
+          "file": "data/sources/imperialism/updates/20261203T155348Z/scores-20261128-35.json.gz",
           "sha256": "a9a8a74a40ed5a46c24ebed8bd8794a315ae499c575defe8bcc0cb8ab092de51"
         },
         {
           "url": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/scoreboard?dates=20261128&groups=37&limit=500",
-          "file": "data/sources/imperialism/updates/20261202T114951Z/scores-20261128-37.json.gz",
-          "sha256": "2a4d37d3160734789c7da0d137f116dc4d49a91398a924b4e72e6f5c859529ab"
+          "file": "data/sources/imperialism/updates/20261203T155348Z/scores-20261128-37.json.gz",
+          "sha256": "a3e7e10739bc397a39457a943a3d3825155000bc07bf08b4dc5bfcd94e2a8014"
         },
         {
           "url": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/scoreboard?dates=20261129&groups=80&limit=500",
-          "file": "data/sources/imperialism/updates/20261202T114951Z/scores-20261129-80.json.gz",
+          "file": "data/sources/imperialism/updates/20261203T155348Z/scores-20261129-80.json.gz",
           "sha256": "43efb8f209d7e579945f0f6fd2e7621c007d731f4511fa8930ec4f97b22bdbc8"
         },
         {
           "url": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/scoreboard?dates=20261129&groups=81&limit=500",
-          "file": "data/sources/imperialism/updates/20261202T114951Z/scores-20261129-81.json.gz",
+          "file": "data/sources/imperialism/updates/20261203T155348Z/scores-20261129-81.json.gz",
           "sha256": "f43b6528022d66a3f8cea4b0d955e1c6d1cd83cb79e15a353ada3fe532d2f53b"
         },
         {
           "url": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/scoreboard?dates=20261129&groups=35&limit=500",
-          "file": "data/sources/imperialism/updates/20261202T114951Z/scores-20261129-35.json.gz",
+          "file": "data/sources/imperialism/updates/20261203T155348Z/scores-20261129-35.json.gz",
           "sha256": "de4188a45bee1dd21c35a580e730e08c7806ecd9df55ec01d7b134cf801a5dff"
         },
         {
           "url": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/scoreboard?dates=20261129&groups=37&limit=500",
-          "file": "data/sources/imperialism/updates/20261202T114951Z/scores-20261129-37.json.gz",
+          "file": "data/sources/imperialism/updates/20261203T155348Z/scores-20261129-37.json.gz",
           "sha256": "7aaaee26096a4bdf756fb276db742baefcfef0ab895cbe7d187e99d75553adf5"
         },
         {
           "url": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/scoreboard?dates=20261130&groups=80&limit=500",
-          "file": "data/sources/imperialism/updates/20261202T114951Z/scores-20261130-80.json.gz",
+          "file": "data/sources/imperialism/updates/20261203T155348Z/scores-20261130-80.json.gz",
           "sha256": "43efb8f209d7e579945f0f6fd2e7621c007d731f4511fa8930ec4f97b22bdbc8"
         },
         {
           "url": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/scoreboard?dates=20261130&groups=81&limit=500",
-          "file": "data/sources/imperialism/updates/20261202T114951Z/scores-20261130-81.json.gz",
+          "file": "data/sources/imperialism/updates/20261203T155348Z/scores-20261130-81.json.gz",
           "sha256": "f43b6528022d66a3f8cea4b0d955e1c6d1cd83cb79e15a353ada3fe532d2f53b"
         },
         {
           "url": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/scoreboard?dates=20261130&groups=35&limit=500",
-          "file": "data/sources/imperialism/updates/20261202T114951Z/scores-20261130-35.json.gz",
+          "file": "data/sources/imperialism/updates/20261203T155348Z/scores-20261130-35.json.gz",
           "sha256": "de4188a45bee1dd21c35a580e730e08c7806ecd9df55ec01d7b134cf801a5dff"
         },
         {
           "url": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/scoreboard?dates=20261130&groups=37&limit=500",
-          "file": "data/sources/imperialism/updates/20261202T114951Z/scores-20261130-37.json.gz",
+          "file": "data/sources/imperialism/updates/20261203T155348Z/scores-20261130-37.json.gz",
           "sha256": "7aaaee26096a4bdf756fb276db742baefcfef0ab895cbe7d187e99d75553adf5"
         },
         {
           "url": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/scoreboard?dates=20261201&groups=80&limit=500",
-          "file": "data/sources/imperialism/updates/20261202T114951Z/scores-20261201-80.json.gz",
+          "file": "data/sources/imperialism/updates/20261203T155348Z/scores-20261201-80.json.gz",
           "sha256": "43efb8f209d7e579945f0f6fd2e7621c007d731f4511fa8930ec4f97b22bdbc8"
         },
         {
           "url": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/scoreboard?dates=20261201&groups=81&limit=500",
-          "file": "data/sources/imperialism/updates/20261202T114951Z/scores-20261201-81.json.gz",
+          "file": "data/sources/imperialism/updates/20261203T155348Z/scores-20261201-81.json.gz",
           "sha256": "f43b6528022d66a3f8cea4b0d955e1c6d1cd83cb79e15a353ada3fe532d2f53b"
         },
         {
           "url": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/scoreboard?dates=20261201&groups=35&limit=500",
-          "file": "data/sources/imperialism/updates/20261202T114951Z/scores-20261201-35.json.gz",
+          "file": "data/sources/imperialism/updates/20261203T155348Z/scores-20261201-35.json.gz",
           "sha256": "de4188a45bee1dd21c35a580e730e08c7806ecd9df55ec01d7b134cf801a5dff"
         },
         {
           "url": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/scoreboard?dates=20261201&groups=37&limit=500",
-          "file": "data/sources/imperialism/updates/20261202T114951Z/scores-20261201-37.json.gz",
+          "file": "data/sources/imperialism/updates/20261203T155348Z/scores-20261201-37.json.gz",
           "sha256": "7aaaee26096a4bdf756fb276db742baefcfef0ab895cbe7d187e99d75553adf5"
         },
         {
           "url": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/scoreboard?dates=20261202&groups=80&limit=500",
-          "file": "data/sources/imperialism/updates/20261202T114951Z/scores-20261202-80.json.gz",
+          "file": "data/sources/imperialism/updates/20261203T155348Z/scores-20261202-80.json.gz",
           "sha256": "43efb8f209d7e579945f0f6fd2e7621c007d731f4511fa8930ec4f97b22bdbc8"
         },
         {
           "url": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/scoreboard?dates=20261202&groups=81&limit=500",
-          "file": "data/sources/imperialism/updates/20261202T114951Z/scores-20261202-81.json.gz",
+          "file": "data/sources/imperialism/updates/20261203T155348Z/scores-20261202-81.json.gz",
           "sha256": "f43b6528022d66a3f8cea4b0d955e1c6d1cd83cb79e15a353ada3fe532d2f53b"
         },
         {
           "url": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/scoreboard?dates=20261202&groups=35&limit=500",
-          "file": "data/sources/imperialism/updates/20261202T114951Z/scores-20261202-35.json.gz",
+          "file": "data/sources/imperialism/updates/20261203T155348Z/scores-20261202-35.json.gz",
           "sha256": "de4188a45bee1dd21c35a580e730e08c7806ecd9df55ec01d7b134cf801a5dff"
         },
         {
           "url": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/scoreboard?dates=20261202&groups=37&limit=500",
-          "file": "data/sources/imperialism/updates/20261202T114951Z/scores-20261202-37.json.gz",
+          "file": "data/sources/imperialism/updates/20261203T155348Z/scores-20261202-37.json.gz",
+          "sha256": "7aaaee26096a4bdf756fb276db742baefcfef0ab895cbe7d187e99d75553adf5"
+        },
+        {
+          "url": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/scoreboard?dates=20261203&groups=80&limit=500",
+          "file": "data/sources/imperialism/updates/20261203T155348Z/scores-20261203-80.json.gz",
+          "sha256": "43efb8f209d7e579945f0f6fd2e7621c007d731f4511fa8930ec4f97b22bdbc8"
+        },
+        {
+          "url": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/scoreboard?dates=20261203&groups=81&limit=500",
+          "file": "data/sources/imperialism/updates/20261203T155348Z/scores-20261203-81.json.gz",
+          "sha256": "f43b6528022d66a3f8cea4b0d955e1c6d1cd83cb79e15a353ada3fe532d2f53b"
+        },
+        {
+          "url": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/scoreboard?dates=20261203&groups=35&limit=500",
+          "file": "data/sources/imperialism/updates/20261203T155348Z/scores-20261203-35.json.gz",
+          "sha256": "de4188a45bee1dd21c35a580e730e08c7806ecd9df55ec01d7b134cf801a5dff"
+        },
+        {
+          "url": "https://site.api.espn.com/apis/site/v2/sports/football/college-football/scoreboard?dates=20261203&groups=37&limit=500",
+          "file": "data/sources/imperialism/updates/20261203T155348Z/scores-20261203-37.json.gz",
           "sha256": "7aaaee26096a4bdf756fb276db742baefcfef0ab895cbe7d187e99d75553adf5"
         }
       ]
